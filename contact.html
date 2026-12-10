@@ -1,0 +1,1382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | Belleville Dental</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --primary:#087E9B;
+    --secondary:#19B8B0;
+    --dark:#123447;
+    --text:#344D5B;
+    --muted:#71818B;
+    --light:#F2F9FA;
+    --white:#fff;
+    --border:#E1EEEE;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    color:var(--text);
+    background:#fff;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:80px 0;
+}
+
+/* NAVBAR */
+
+#navbar{
+    width:100%;
+    position:relative;
+    z-index:1000;
+}
+
+/* HERO */
+
+.hero{
+    padding:85px 0;
+    background:linear-gradient(120deg,#EAF8FA,#F6FCFD);
+}
+
+.hero-content{
+    max-width:750px;
+    text-align:center;
+    margin:auto;
+}
+
+.hero-tag{
+    display:inline-block;
+    background:white;
+    color:var(--primary);
+    padding:8px 17px;
+    border-radius:30px;
+    font-size:11px;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    color:var(--dark);
+    font-size:clamp(35px,5vw,55px);
+    line-height:1.2;
+    font-weight:800;
+    margin-bottom:18px;
+}
+
+.hero h1 span{
+    color:var(--primary);
+}
+
+.hero p{
+    color:var(--muted);
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:13px 21px;
+    border-radius:8px;
+    text-decoration:none;
+    border:1px solid transparent;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:12px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,#087E9B,#19B8B0);
+    color:white;
+}
+
+.btn-primary:hover{
+    background:var(--dark);
+    transform:translateY(-3px);
+}
+
+/* SECTION HEADINGS */
+
+.section-title{
+    text-align:center;
+    color:var(--dark);
+    font-size:34px;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:var(--muted);
+    font-size:13px;
+    margin-bottom:40px;
+}
+
+/* CONTACT GRID */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:.85fr 1.4fr;
+    gap:35px;
+    align-items:start;
+}
+
+/* CONTACT INFORMATION */
+
+.contact-info{
+    background:var(--dark);
+    padding:30px;
+    border-radius:15px;
+    color:white;
+}
+
+.contact-info h2{
+    font-size:25px;
+    font-weight:800;
+    margin-bottom:12px;
+}
+
+.contact-info>p{
+    color:#D0E1E8;
+    font-size:12px;
+    margin-bottom:28px;
+}
+
+.info-item{
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.info-icon{
+    width:43px;
+    height:43px;
+    min-width:43px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(25,184,176,.16);
+    color:#40D5CB;
+    border-radius:10px;
+    font-size:20px;
+}
+
+.info-item h4{
+    font-size:13px;
+    margin-bottom:4px;
+}
+
+.info-item p{
+    font-size:11px;
+    color:#D0E1E8;
+}
+
+.contact-social{
+    display:flex;
+    gap:10px;
+    margin-top:30px;
+}
+
+.contact-social a{
+    width:37px;
+    height:37px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:8px;
+    background:rgba(255,255,255,.1);
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.contact-social a:hover{
+    background:var(--secondary);
+    transform:translateY(-4px);
+}
+
+/* APPOINTMENT FORM */
+
+.form-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(18,52,71,.08);
+    border:1px solid var(--border);
+}
+
+.form-card h2{
+    color:var(--dark);
+    font-size:24px;
+    font-weight:800;
+    margin-bottom:6px;
+}
+
+.form-description{
+    color:var(--muted);
+    font-size:12px;
+    margin-bottom:25px;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+.form-group label{
+    display:block;
+    font-size:11px;
+    font-weight:700;
+    color:var(--dark);
+    margin-bottom:7px;
+}
+
+.form-control,
+.form-select{
+    width:100%;
+    padding:13px;
+    border:1px solid #D8E6E9;
+    border-radius:8px;
+    outline:none;
+    font-family:inherit;
+    font-size:12px;
+    background:white;
+    color:var(--dark);
+    transition:.3s;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:var(--secondary);
+    box-shadow:0 0 0 3px rgba(25,184,176,.12);
+}
+
+.form-group.full{
+    grid-column:1/-1;
+}
+
+.form-group button{
+    width:100%;
+    margin-top:5px;
+}
+
+.invalid-feedback{
+    display:none;
+    color:#dc3545;
+    font-size:10px;
+    margin-top:5px;
+}
+
+.form-group.error .invalid-feedback{
+    display:block;
+}
+
+.form-group.error input,
+.form-group.error select{
+    border-color:#dc3545;
+}
+
+/* ALERT */
+
+.alert{
+    padding:13px;
+    margin-top:17px;
+    border-radius:8px;
+    font-size:12px;
+}
+
+.success{
+    background:#E7F8EE;
+    color:#167544;
+}
+
+.danger{
+    background:#FCE9EB;
+    color:#B02A37;
+}
+
+/* BOOKINGS */
+
+.bookings-section{
+    background:var(--light);
+}
+
+.booking-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.booking-header h3{
+    color:var(--dark);
+    font-size:20px;
+    font-weight:800;
+}
+
+.clear-btn{
+    border:0;
+    background:none;
+    color:#dc3545;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:11px;
+    font-weight:700;
+}
+
+.booking-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.booking-item{
+    background:white;
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    box-shadow:0 4px 15px rgba(18,52,71,.04);
+}
+
+.booking-item strong{
+    color:var(--dark);
+    font-size:13px;
+}
+
+.booking-item p{
+    color:var(--muted);
+    font-size:11px;
+    margin-top:5px;
+}
+
+.cancel-btn{
+    border:1px solid #dc3545;
+    color:#dc3545;
+    background:white;
+    border-radius:6px;
+    padding:8px 12px;
+    cursor:pointer;
+    font-size:10px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.cancel-btn:hover{
+    background:#dc3545;
+    color:white;
+}
+
+.no-bookings{
+    background:white;
+    border:1px dashed #C9DDDF;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    color:var(--muted);
+    font-size:12px;
+    grid-column:1/-1;
+}
+
+/* FOOTER */
+
+#footer{
+    width:100%;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px){
+    .contact-grid{
+        grid-template-columns:1fr 1.3fr;
+        gap:20px;
+    }
+}
+
+@media(max-width:850px){
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    section{
+        padding:60px 0;
+    }
+
+    .hero{
+        padding:65px 0;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .section-title{
+        font-size:27px;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-group.full{
+        grid-column:auto;
+    }
+
+    .form-card{
+        padding:20px;
+    }
+
+    .contact-info{
+        padding:23px;
+    }
+
+    .booking-grid{
+        grid-template-columns:1fr;
+    }
+
+    .booking-header{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .booking-item{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .cancel-btn{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div id="navbar"></div>
+
+<!-- HERO -->
+
+<header class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                <i class="bi bi-calendar-check"></i>
+                CONTACT & APPOINTMENT
+            </span>
+
+            <h1>Let's take care of your <span>smile.</span></h1>
+
+            <p>
+                Get in touch with our dental team and book your appointment.
+                We are here to help you maintain a healthy smile.
+            </p>
+
+            <a href="#appointment" class="btn btn-primary">
+                Book Your Visit
+                <i class="bi bi-arrow-down"></i>
+            </a>
+
+        </div>
+    </div>
+</header>
+
+<!-- CONTACT AND APPOINTMENT -->
+
+<section id="appointment">
+    <div class="container">
+
+        <h2 class="section-title">Contact & Book Appointment</h2>
+
+        <p class="section-subtitle">
+            Contact our team or schedule your dental visit.
+        </p>
+
+        <div class="contact-grid">
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-info">
+
+                <h2>Get In Touch</h2>
+
+                <p>
+                    Have questions or need an appointment?
+                    Contact Belleville Dental.
+                </p>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="bi bi-telephone"></i>
+                    </div>
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p>[Your Phone Number]</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="bi bi-envelope"></i>
+                    </div>
+                    <div>
+                        <h4>Email Address</h4>
+                        <p>[Your Email Address]</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="bi bi-geo-alt"></i>
+                    </div>
+                    <div>
+                        <h4>Clinic Address</h4>
+                        <p>[Your Clinic Address]</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="bi bi-clock"></i>
+                    </div>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Monday - Saturday</p>
+                        <p>9:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <a href="#" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- APPOINTMENT FORM -->
+
+            <form class="form-card" id="apptForm" novalidate>
+
+                <h2>Book Your Appointment</h2>
+
+                <p class="form-description">
+                    Fill out the form below to schedule your dental visit.
+                </p>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="fName">Full Name</label>
+                        <input class="form-control"
+                               id="fName"
+                               type="text"
+                               placeholder="Enter your full name"
+                               required
+                               minlength="3">
+                        <small class="invalid-feedback">
+                            Enter your full name.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fPhone">Phone Number</label>
+                        <input class="form-control"
+                               id="fPhone"
+                               type="tel"
+                               placeholder="Enter phone number"
+                               required>
+                        <small class="invalid-feedback">
+                            Enter your phone number.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fEmail">Email Address</label>
+                        <input class="form-control"
+                               id="fEmail"
+                               type="email"
+                               placeholder="Enter your email"
+                               required>
+                        <small class="invalid-feedback">
+                            Enter a valid email.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fTopic">Dental Concern</label>
+                        <select class="form-select" id="fTopic" required>
+                            <option value="">Choose Concern</option>
+                        </select>
+                        <small class="invalid-feedback">
+                            Choose a dental concern.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fDoctor">Select Doctor</label>
+                        <select class="form-select" id="fDoctor" required>
+                            <option value="">Choose Doctor</option>
+                        </select>
+                        <small class="invalid-feedback">
+                            Choose a doctor.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fDate">Appointment Date</label>
+                        <input class="form-control"
+                               id="fDate"
+                               type="date"
+                               required>
+                        <small class="invalid-feedback">
+                            Choose a valid date.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fTime">Appointment Time</label>
+                        <select class="form-select" id="fTime" required>
+                            <option value="">Choose Time</option>
+                        </select>
+                        <small class="invalid-feedback">
+                            Choose an appointment time.
+                        </small>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="fMsg">Message (Optional)</label>
+                        <textarea class="form-control"
+                                  id="fMsg"
+                                  rows="4"
+                                  placeholder="Write your message..."></textarea>
+                    </div>
+
+                    <div class="form-group full">
+                        <button class="btn btn-primary" type="submit">
+                            Confirm Appointment
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <div id="formAlert" aria-live="polite"></div>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<!-- YOUR BOOKINGS -->
+
+<section class="bookings-section">
+    <div class="container">
+
+        <div class="booking-header">
+            <div>
+                <h3>Your Bookings</h3>
+                <p style="color:var(--muted);font-size:12px;">
+                    View appointments saved in this browser.
+                </p>
+            </div>
+
+            <button class="clear-btn" id="clearAppts" type="button">
+                <i class="bi bi-trash"></i>
+                Clear All Bookings
+            </button>
+        </div>
+
+        <div class="booking-grid" id="apptList"></div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<div id="footer"></div>
+
+
+<script>
+
+// ===================================
+// 1. WAIT FOR HTML TO LOAD
+// ===================================
+
+document.addEventListener("DOMContentLoaded", function(){
+
+    // ===================================
+    // 2. NAVBAR FETCH
+    // ===================================
+
+    fetch("navbar.html")
+    .then(response => {
+        if(!response.ok) throw new Error("Navbar not found");
+        return response.text();
+    })
+    .then(data => {
+
+        document.getElementById("navbar").innerHTML = data;
+
+        const currentPage =
+            window.location.pathname.split("/").pop() || "index.html";
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+
+            if(link.getAttribute("href") === currentPage){
+                link.classList.add("active");
+            }
+
+        });
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        if(menuToggle && navLinks){
+
+            menuToggle.addEventListener("click", function(){
+
+                navLinks.classList.toggle("show");
+                menuToggle.classList.toggle("open");
+
+                menuToggle.setAttribute(
+                    "aria-expanded",
+                    navLinks.classList.contains("show")
+                );
+
+            });
+
+            navLinks.querySelectorAll("a").forEach(link => {
+
+                link.addEventListener("click", function(){
+
+                    navLinks.classList.remove("show");
+                    menuToggle.classList.remove("open");
+
+                    menuToggle.setAttribute("aria-expanded","false");
+
+                });
+
+            });
+
+        }
+
+    })
+    .catch(error => console.error("Navbar error:",error));
+
+
+    // ===================================
+    // 3. FOOTER FETCH
+    // ===================================
+
+    fetch("footer.html")
+    .then(response => {
+        if(!response.ok) throw new Error("Footer not found");
+        return response.text();
+    })
+    .then(data => {
+        document.getElementById("footer").innerHTML = data;
+    })
+    .catch(error => console.error("Footer error:",error));
+
+
+    // ===================================
+    // 4. SELECT ELEMENTS
+    // ===================================
+
+    const $ = selector => document.querySelector(selector);
+
+    const form = $("#apptForm");
+    const topicSelect = $("#fTopic");
+    const doctorSelect = $("#fDoctor");
+    const dateInput = $("#fDate");
+    const timeSelect = $("#fTime");
+    const alertBox = $("#formAlert");
+    const bookingList = $("#apptList");
+
+
+    // ===================================
+    // 5. DENTAL CONCERNS
+    // ===================================
+
+    const topics = [
+
+        {id:"implants",name:"Dental Implants"},
+        {id:"gum",name:"Gum Disease"},
+        {id:"whitening",name:"Teeth Whitening"},
+        {id:"oral-cancer",name:"Oral Cancer"},
+        {id:"ortho",name:"Orthodontics"},
+        {id:"decay",name:"Tooth Decay"}
+
+    ];
+
+
+    // ===================================
+    // 6. DOCTORS
+    // ===================================
+
+    const doctors = [
+
+        {id:"d1",name:"Dr. Ayesha Rahman"},
+        {id:"d2",name:"Dr. Hamza Qureshi"},
+        {id:"d3",name:"Dr. Sana Malik"},
+        {id:"d4",name:"Dr. Imran Siddiqui"},
+        {id:"d5",name:"Dr. Mariam Farooq"},
+        {id:"d6",name:"Dr. Bilal Ahmed"}
+
+    ];
+
+
+    // ===================================
+    // 7. TIME SLOTS
+    // ===================================
+
+    const timeSlots = [
+
+        "09:00 AM",
+        "10:00 AM",
+        "11:00 AM",
+        "12:00 PM",
+        "02:00 PM",
+        "03:00 PM",
+        "04:00 PM",
+        "05:00 PM"
+
+    ];
+
+
+    // ===================================
+    // 8. LOCAL STORAGE
+    // ===================================
+
+    const STORAGE_KEY = "bellevilleAppointments";
+
+    let appointments = [];
+
+    try{
+
+        appointments =
+            JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+
+        if(!Array.isArray(appointments)){
+            appointments = [];
+        }
+
+    }catch(error){
+
+        appointments = [];
+
+    }
+
+
+    function saveAppointments(){
+
+        localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify(appointments)
+        );
+
+    }
+
+
+    // ===================================
+    // 9. FILL DENTAL CONCERNS AND DOCTORS
+    // ===================================
+
+    function fillAppointmentOptions(){
+
+        topicSelect.innerHTML =
+            '<option value="">Choose Concern</option>';
+
+        topics.forEach(topic => {
+
+            const option = document.createElement("option");
+
+            option.value = topic.id;
+            option.textContent = topic.name;
+
+            topicSelect.appendChild(option);
+
+        });
+
+
+        doctorSelect.innerHTML =
+            '<option value="">Choose Doctor</option>';
+
+        doctors.forEach(doctor => {
+
+            const option = document.createElement("option");
+
+            option.value = doctor.id;
+            option.textContent = doctor.name;
+
+            doctorSelect.appendChild(option);
+
+        });
+
+        refreshTimeSlots();
+
+    }
+
+
+    // ===================================
+    // 10. MINIMUM APPOINTMENT DATE
+    // ===================================
+
+    function setMinimumDate(){
+
+        const today = new Date();
+
+        const year = today.getFullYear();
+        const month = String(today.getMonth()+1).padStart(2,"0");
+        const day = String(today.getDate()).padStart(2,"0");
+
+        dateInput.min = `${year}-${month}-${day}`;
+
+    }
+
+
+    // ===================================
+    // 11. AVAILABLE TIME SLOTS
+    // ===================================
+
+    function refreshTimeSlots(){
+
+        const date = dateInput.value;
+        const doctor = doctorSelect.value;
+
+        const bookedTimes = appointments
+
+            .filter(item =>
+                item.date === date &&
+                item.doctor === doctor
+            )
+
+            .map(item => item.time);
+
+
+        timeSelect.innerHTML =
+            '<option value="">Choose Time</option>';
+
+
+        timeSlots.forEach(time => {
+
+            const option = document.createElement("option");
+
+            option.value = time;
+
+            if(bookedTimes.includes(time)){
+
+                option.textContent = time + " (Booked)";
+                option.disabled = true;
+
+            }else{
+
+                option.textContent = time;
+
+            }
+
+            timeSelect.appendChild(option);
+
+        });
+
+    }
+
+
+    dateInput.addEventListener("change",refreshTimeSlots);
+
+    doctorSelect.addEventListener("change",refreshTimeSlots);
+
+
+    // ===================================
+    // 12. SHOW MESSAGE
+    // ===================================
+
+    function showAlert(message,type){
+
+        alertBox.innerHTML = "";
+
+        const alert = document.createElement("div");
+
+        alert.className = "alert " + type;
+        alert.textContent = message;
+
+        alertBox.appendChild(alert);
+
+    }
+
+
+    // ===================================
+    // 13. DISPLAY APPOINTMENTS
+    // ===================================
+
+    function renderAppointments(){
+
+        bookingList.innerHTML = "";
+
+        if(appointments.length === 0){
+
+            const empty = document.createElement("div");
+
+            empty.className = "no-bookings";
+            empty.innerHTML =
+                '<i class="bi bi-calendar2-x" style="font-size:30px;"></i><p>No bookings yet.</p>';
+
+            bookingList.appendChild(empty);
+
+            return;
+
+        }
+
+
+        appointments.forEach(item => {
+
+            const doctor = doctors.find(d => d.id === item.doctor);
+            const topic = topics.find(t => t.id === item.topic);
+
+            const card = document.createElement("div");
+
+            card.className = "booking-item";
+
+            const details = document.createElement("div");
+
+            const name = document.createElement("strong");
+            name.textContent = item.name;
+
+            const phone = document.createElement("p");
+            phone.textContent = "Phone: " + item.phone;
+
+            const email = document.createElement("p");
+            email.textContent = "Email: " + item.email;
+
+            const doctorName = document.createElement("p");
+            doctorName.textContent =
+                "Doctor: " + (doctor ? doctor.name : "Doctor");
+
+            const concern = document.createElement("p");
+            concern.textContent =
+                "Concern: " + (topic ? topic.name : "Dental Concern");
+
+            const date = document.createElement("p");
+            date.textContent = "Date: " + item.date;
+
+            const time = document.createElement("p");
+            time.textContent = "Time: " + item.time;
+
+            details.append(
+                name,
+                phone,
+                email,
+                doctorName,
+                concern,
+                date,
+                time
+            );
+
+
+            const cancelButton = document.createElement("button");
+
+            cancelButton.className = "cancel-btn";
+            cancelButton.type = "button";
+            cancelButton.textContent = "Cancel";
+
+            cancelButton.addEventListener("click",function(){
+
+                appointments = appointments.filter(
+                    appointment => appointment.id !== item.id
+                );
+
+                saveAppointments();
+                renderAppointments();
+                refreshTimeSlots();
+
+                showAlert(
+                    "Appointment cancelled successfully.",
+                    "success"
+                );
+
+            });
+
+
+            card.append(details,cancelButton);
+
+            bookingList.appendChild(card);
+
+        });
+
+    }
+
+
+    // ===================================
+    // 14. FORM SUBMISSION
+    // ===================================
+
+    form.addEventListener("submit",function(event){
+
+        event.preventDefault();
+
+        alertBox.innerHTML = "";
+
+        form.querySelectorAll(".form-group").forEach(group => {
+            group.classList.remove("error");
+        });
+
+        let valid = true;
+
+
+        // Check required fields
+
+        form.querySelectorAll(
+            ".form-group input[required], .form-group select[required]"
+        ).forEach(input => {
+
+            if(!input.checkValidity()){
+
+                input.closest(".form-group").classList.add("error");
+
+                valid = false;
+
+            }
+
+        });
+
+
+        if(!valid){
+
+            showAlert(
+                "Please fill all required fields correctly.",
+                "danger"
+            );
+
+            return;
+
+        }
+
+
+        // Check date
+
+        const selectedDate = new Date(
+            dateInput.value + "T00:00:00"
+        );
+
+        const today = new Date();
+        today.setHours(0,0,0,0);
+
+        if(
+            selectedDate < today ||
+            selectedDate.getDay() === 0
+        ){
+
+            showAlert(
+                "Please select a valid date. Sunday is closed.",
+                "danger"
+            );
+
+            return;
+
+        }
+
+
+        // Check time
+
+        if(!timeSelect.value){
+
+            showAlert(
+                "Please select an available appointment time.",
+                "danger"
+            );
+
+            return;
+
+        }
+
+
+        // Check duplicate appointment
+
+        const alreadyBooked = appointments.some(item =>
+
+            item.date === dateInput.value &&
+            item.doctor === doctorSelect.value &&
+            item.time === timeSelect.value
+
+        );
+
+
+        if(alreadyBooked){
+
+            showAlert(
+                "This appointment time is already booked. Please choose another time.",
+                "danger"
+            );
+
+            refreshTimeSlots();
+
+            return;
+
+        }
+
+
+        // Create appointment
+
+        const appointment = {
+
+            id:Date.now().toString(),
+
+            name:$("#fName").value.trim(),
+
+            phone:$("#fPhone").value.trim(),
+
+            email:$("#fEmail").value.trim(),
+
+            topic:topicSelect.value,
+
+            doctor:doctorSelect.value,
+
+            date:dateInput.value,
+
+            time:timeSelect.value,
+
+            message:$("#fMsg").value.trim()
+
+        };
+
+
+        // Save appointment
+
+        appointments.push(appointment);
+
+        saveAppointments();
+
+        renderAppointments();
+
+
+        // Success message
+
+        showAlert(
+            "Your appointment has been saved successfully!",
+            "success"
+        );
+
+
+        // Reset form
+
+        form.reset();
+
+        form.querySelectorAll(".form-group").forEach(group => {
+            group.classList.remove("error");
+        });
+
+        refreshTimeSlots();
+
+    });
+
+
+    // ===================================
+    // 15. CLEAR ALL BOOKINGS
+    // ===================================
+
+    $("#clearAppts").addEventListener("click",function(){
+
+        if(appointments.length === 0){
+
+            alert("There are no bookings to clear.");
+
+            return;
+
+        }
+
+
+        if(confirm("Are you sure you want to clear all bookings?")){
+
+            appointments = [];
+
+            saveAppointments();
+
+            renderAppointments();
+
+            refreshTimeSlots();
+
+            showAlert(
+                "All bookings have been cleared.",
+                "success"
+            );
+
+        }
+
+    });
+
+
+    // ===================================
+    // 16. INITIALIZE EVERYTHING
+    // ===================================
+
+    setMinimumDate();
+
+    fillAppointmentOptions();
+
+    renderAppointments();
+
+    const yearElement = $("#year");
+
+    if(yearElement){
+        yearElement.textContent = new Date().getFullYear();
+    }
+
+});
+</script>
+
+</body>
+</html>

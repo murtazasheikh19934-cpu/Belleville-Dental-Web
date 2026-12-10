@@ -1,0 +1,1071 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research | Belleville Dental</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --primary:#087E9B;
+    --secondary:#19B8B0;
+    --dark:#123447;
+    --text:#344D5B;
+    --muted:#71818B;
+    --light:#F2F9FA;
+    --white:#fff;
+    --border:#E1EEEE;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    color:var(--text);
+    background:#fff;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:80px 0;
+}
+
+.soft-bg{
+    background:var(--light);
+}
+
+/* NAVBAR */
+
+#navbar{
+    width:100%;
+    position:relative;
+    z-index:1000;
+}
+
+.navbar{
+    width:100%;
+    min-height:88px;
+    padding:12px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 25px rgba(18,52,71,.08);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+}
+
+.logo-icon{
+    width:48px;
+    height:48px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:27px;
+    background:linear-gradient(135deg,#087E9B,#20C4B5);
+    border-radius:14px;
+}
+
+.logo-text{
+    font-size:23px;
+    font-weight:800;
+    color:var(--dark);
+}
+
+.logo-text small{
+    display:block;
+    font-size:9px;
+    letter-spacing:1.5px;
+    color:var(--secondary);
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:23px;
+}
+
+.nav-links a{
+    color:var(--text);
+    text-decoration:none;
+    font-size:12px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    color:var(--secondary);
+}
+
+.nav-links .contact-link{
+    background:linear-gradient(135deg,#087E9B,#19B8B0);
+    color:white;
+    padding:12px 18px;
+    border-radius:8px;
+}
+
+.menu-toggle{
+    display:none;
+    border:1px solid #D5EEEE;
+    background:#EAF7F8;
+    border-radius:8px;
+    width:44px;
+    height:42px;
+    cursor:pointer;
+}
+
+.menu-toggle span{
+    display:block;
+    width:23px;
+    height:2px;
+    background:var(--primary);
+    margin:5px auto;
+    transition:.3s;
+}
+
+.menu-toggle.open span:first-child{
+    transform:translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.open span:nth-child(2){
+    opacity:0;
+}
+
+.menu-toggle.open span:last-child{
+    transform:translateY(-7px) rotate(-45deg);
+}
+
+/* HERO */
+
+.hero{
+    padding:95px 0;
+    background:linear-gradient(120deg,#EAF8FA,#F6FCFD);
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-content{
+    max-width:800px;
+    position:relative;
+    z-index:1;
+}
+
+.hero-tag{
+    display:inline-block;
+    background:white;
+    color:var(--primary);
+    padding:8px 17px;
+    border-radius:30px;
+    font-size:11px;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    color:var(--dark);
+    font-size:clamp(35px,5vw,58px);
+    line-height:1.2;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:var(--primary);
+}
+
+.hero p{
+    color:var(--muted);
+    font-size:15px;
+    margin-bottom:28px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:13px 21px;
+    border-radius:8px;
+    text-decoration:none;
+    border:1px solid transparent;
+    cursor:pointer;
+    font-size:12px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,#087E9B,#19B8B0);
+    color:white;
+}
+
+.btn-primary:hover{
+    background:var(--dark);
+    transform:translateY(-3px);
+}
+
+.btn-outline{
+    border-color:var(--primary);
+    color:var(--primary);
+    background:white;
+}
+
+.btn-outline:hover{
+    background:var(--primary);
+    color:white;
+}
+
+/* SECTION HEADINGS */
+
+.section-title{
+    text-align:center;
+    color:var(--dark);
+    font-size:34px;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:var(--muted);
+    font-size:13px;
+    margin-bottom:40px;
+}
+
+/* CARDS */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+}
+
+.card{
+    background:white;
+    border:1px solid var(--border);
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(18,52,71,.05);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 12px 30px rgba(8,126,155,.13);
+}
+
+.card-body{
+    padding:24px;
+}
+
+.card h3,
+.card h5{
+    color:var(--dark);
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:var(--muted);
+    font-size:12px;
+    margin-bottom:12px;
+}
+
+.topic-card{
+    cursor:pointer;
+}
+
+.topic-icon{
+    width:55px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#EAF8FA;
+    color:var(--primary);
+    border-radius:13px;
+    font-size:25px;
+    margin-bottom:18px;
+}
+
+.read-more{
+    color:var(--primary);
+    font-size:12px;
+    font-weight:800;
+}
+
+/* PUBLICATIONS */
+
+.filters{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:15px;
+    margin-bottom:28px;
+}
+
+.form-control,
+.form-select{
+    width:100%;
+    padding:13px;
+    border:1px solid #D8E6E9;
+    border-radius:8px;
+    outline:none;
+    font-size:12px;
+    background:white;
+    color:var(--dark);
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:var(--secondary);
+    box-shadow:0 0 0 3px rgba(25,184,176,.12);
+}
+
+.pub-badge{
+    display:inline-block;
+    background:#EAF8FA;
+    color:var(--primary);
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:10px;
+    font-weight:800;
+    margin-bottom:12px;
+}
+
+.pub-year{
+    float:right;
+    color:var(--muted);
+    font-size:11px;
+}
+
+.empty{
+    text-align:center;
+    padding:25px;
+    color:var(--muted);
+}
+
+/* TEAM */
+
+.doc-img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    object-position:top;
+    background:#EAF8FA;
+}
+
+.doc-role{
+    color:var(--primary)!important;
+    font-weight:700;
+}
+
+.doc-topics{
+    color:var(--primary)!important;
+    font-weight:600;
+}
+
+.btn-small{
+    width:100%;
+    margin-top:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:var(--dark);
+    color:white;
+    padding:25px 0;
+    text-align:center;
+    font-size:11px;
+}
+
+/* MODAL */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:2000;
+    background:rgba(10,35,48,.7);
+    padding:20px;
+    align-items:center;
+    justify-content:center;
+}
+
+.modal.show{
+    display:flex;
+}
+
+.modal-content{
+    width:100%;
+    max-width:700px;
+    max-height:85vh;
+    overflow:auto;
+    background:white;
+    border-radius:14px;
+}
+
+.modal-header,
+.modal-footer{
+    padding:17px 22px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:1px solid var(--border);
+}
+
+.modal-header h3{
+    color:var(--dark);
+}
+
+.modal-close{
+    border:0;
+    background:none;
+    font-size:25px;
+    cursor:pointer;
+}
+
+.modal-body{
+    padding:22px;
+    font-size:13px;
+}
+
+.modal-body h4{
+    color:var(--dark);
+    margin:17px 0 8px;
+}
+
+.modal-body ul{
+    padding-left:20px;
+}
+
+.modal-footer{
+    border-top:1px solid var(--border);
+    border-bottom:0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px){
+    .nav-links{gap:12px;}
+    .nav-links a{font-size:10px;}
+}
+
+@media(max-width:850px){
+    .menu-toggle{display:block;}
+
+    .nav-links{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:white;
+        display:flex;
+        flex-direction:column;
+        align-items:stretch;
+        gap:0;
+        max-height:0;
+        overflow:hidden;
+        visibility:hidden;
+        padding:0 5%;
+        box-shadow:0 10px 20px rgba(18,52,71,.1);
+        transition:.4s;
+    }
+
+    .nav-links.show{
+        max-height:550px;
+        visibility:visible;
+        padding:15px 5% 25px;
+    }
+
+    .nav-links a{
+        padding:13px 8px;
+        border-bottom:1px solid #edf2f4;
+        font-size:12px;
+    }
+
+    .nav-links .contact-link{
+        text-align:center;
+        margin-top:12px;
+    }
+
+    .grid{grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:600px){
+    section{padding:60px 0;}
+    .hero{padding:70px 0;}
+    .hero h1{font-size:35px;}
+    .section-title{font-size:27px;}
+    .grid{grid-template-columns:1fr;}
+    .filters{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+<!-- HERO -->
+
+<header class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                <i class="bi bi-award"></i>
+                EVIDENCE-BASED DENTAL RESEARCH
+            </span>
+
+            <h1>Evidence-based dental care, <span>backed by research.</span></h1>
+
+            <p>Explore our research, meet our team and discover the latest developments in dental care.</p>
+
+            <a href="contact.html" class="btn btn-primary">
+                Book Appointment <i class="bi bi-arrow-right"></i>
+            </a>
+
+            <a href="#topics" class="btn btn-outline">
+                Explore Research
+            </a>
+
+        </div>
+    </div>
+</header>
+
+<!-- RESEARCH TOPICS -->
+
+<section id="topics">
+    <div class="container">
+
+        <h2 class="section-title">Research Topics</h2>
+        <p class="section-subtitle">Explore our main areas of dental research.</p>
+
+        <div class="grid" id="topicGrid"></div>
+
+    </div>
+</section>
+
+<!-- PUBLICATIONS -->
+
+<section id="publications" class="soft-bg">
+    <div class="container">
+
+        <h2 class="section-title">Research Publications</h2>
+        <p class="section-subtitle">Explore dental research and publications.</p>
+
+        <div class="filters">
+
+            <input type="search" id="pubSearch" class="form-control" placeholder="Search publications...">
+
+            <select id="pubTopic" class="form-select">
+                <option value="all">All Topics</option>
+            </select>
+
+            <select id="pubSort" class="form-select">
+                <option value="new">Newest First</option>
+                <option value="old">Oldest First</option>
+            </select>
+
+        </div>
+
+        <div class="grid" id="pubGrid"></div>
+
+        <p class="empty" id="pubEmpty" hidden>No publications found.</p>
+
+    </div>
+</section>
+
+<!-- RESEARCH TEAM -->
+
+<section id="team">
+    <div class="container">
+
+        <h2 class="section-title">Our Research Team</h2>
+        <p class="section-subtitle">Meet our experienced dental professionals.</p>
+
+        <div class="grid">
+
+            <div class="card doc" data-id="d1">
+                <img src="./ayesha.png" class="doc-img" alt="Dr. Ayesha Rahman">
+
+                <div class="card-body">
+                    <h3 class="doc-name">Dr. Ayesha Rahman</h3>
+                    <p class="doc-role">Head of Research</p>
+                    <p>BDS, FCPS (Periodontology)</p>
+                    <p>Special interest in gum disease and preventive dentistry.</p>
+
+                    <a href="contact.html" class="btn btn-outline btn-small">
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+
+            <div class="card doc" data-id="d2">
+                <img src="./dr hamza.png" class="doc-img" alt="Dr. Hamza Qureshi">
+
+                <div class="card-body">
+                    <h3 class="doc-name">Dr. Hamza Qureshi</h3>
+                    <p class="doc-role">Consultant, Implantology</p>
+                    <p>BDS, MDS (Prosthodontics)</p>
+                    <p>Specialist in dental implants and restorative care.</p>
+
+                    <a href="contact.html" class="btn btn-outline btn-small">
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+
+            <div class="card doc" data-id="d3">
+                <img src="./dr sana malik.png" class="doc-img" alt="Dr. Sana Malik">
+
+                <div class="card-body">
+                    <h3 class="doc-name">Dr. Sana Malik</h3>
+                    <p class="doc-role">Consultant, Orthodontics</p>
+                    <p>BDS, FCPS (Orthodontics)</p>
+                    <p>Specialist in braces and clear aligners.</p>
+
+                    <a href="contact.html" class="btn btn-outline btn-small">
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+
+            <div class="card doc" data-id="d4">
+                <img src="./dr imran.png" class="doc-img" alt="Dr. Imran Siddiqui">
+
+                <div class="card-body">
+                    <h3 class="doc-name">Dr. Imran Siddiqui</h3>
+                    <p class="doc-role">Oral Surgeon</p>
+                    <p>BDS, FCPS (OMFS)</p>
+                    <p>Focuses on oral health and surgical research.</p>
+
+                    <a href="contact.html" class="btn btn-outline btn-small">
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+
+            <div class="card doc" data-id="d5">
+                <img src="./dr mariam.png" class="doc-img" alt="Dr. Mariam Farooq">
+
+                <div class="card-body">
+                    <h3 class="doc-name">Dr. Mariam Farooq</h3>
+                    <p class="doc-role">Restorative Dentist</p>
+                    <p>BDS, MSc (Restorative Dentistry)</p>
+                    <p>Special interest in aesthetic and restorative dentistry.</p>
+
+                    <a href="contact.html" class="btn btn-outline btn-small">
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+
+            <div class="card doc" data-id="d6">
+                <img src="./dr bilal .png" class="doc-img" alt="Dr. Bilal Ahmed">
+
+                <div class="card-body">
+                    <h3 class="doc-name">Dr. Bilal Ahmed</h3>
+                    <p class="doc-role">Research Fellow</p>
+                    <p>BDS, MPH</p>
+                    <p>Works on community and public oral health.</p>
+
+                    <a href="contact.html" class="btn btn-outline btn-small">
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+        © <span id="year"></span> Belleville Dental. All Rights Reserved.
+        <p>Dental education and research.</p>
+    </div>
+</footer>
+
+<!-- TOPIC MODAL -->
+
+<div class="modal" id="topicModal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <h3 id="tmTitle">Research Topic</h3>
+            <button class="modal-close" id="modalClose">&times;</button>
+        </div>
+
+        <div class="modal-body" id="tmBody"></div>
+
+        <div class="modal-footer">
+            <a href="contact.html" class="btn btn-primary">
+                Book Appointment
+            </a>
+        </div>
+
+    </div>
+
+</div>
+<div id="footer"></div>
+<script>
+
+/* NAVBAR FETCH */
+
+fetch("navbar.html")
+.then(response => response.text())
+.then(data => {
+
+    document.getElementById("navbar").innerHTML = data;
+
+    const currentPage = window.location.pathname.split("/").pop() || "index.html";
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        if(link.getAttribute("href") === currentPage){
+            link.classList.add("active");
+        }
+
+    });
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    if(menuToggle && navLinks){
+
+        menuToggle.addEventListener("click", () => {
+
+            navLinks.classList.toggle("show");
+            menuToggle.classList.toggle("open");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                navLinks.classList.contains("show")
+            );
+
+        });
+
+        navLinks.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                navLinks.classList.remove("show");
+                menuToggle.classList.remove("open");
+
+                menuToggle.setAttribute("aria-expanded","false");
+
+            });
+
+        });
+
+    }
+
+})
+.catch(error => console.log("Navbar loading error:",error));
+
+
+/* DATA */
+
+const DB = {
+
+topics:[
+{
+id:"implants",
+name:"Dental Implants",
+icon:"bi-wrench-adjustable",
+summary:"Research on dental implants and replacement teeth.",
+details:"Dental implant research focuses on bone healing, implant stability and long-term oral health.",
+points:["Bone integration","Implant stability","Digital implant planning","Long-term maintenance"]
+},
+{
+id:"gum",
+name:"Gum Disease",
+icon:"bi-droplet-half",
+summary:"Prevention and treatment of gum diseases.",
+details:"Gum disease research focuses on prevention, early detection and maintaining healthy gums.",
+points:["Gum inflammation","Plaque control","Preventive care","Periodontal treatment"]
+},
+{
+id:"whitening",
+name:"Teeth Whitening",
+icon:"bi-stars",
+summary:"Research on safe teeth whitening methods.",
+details:"Whitening research evaluates treatment effectiveness, enamel safety and tooth sensitivity.",
+points:["Whitening methods","Enamel safety","Tooth sensitivity","Long-term results"]
+},
+{
+id:"oral-cancer",
+name:"Oral Cancer",
+icon:"bi-shield-plus",
+summary:"Research on oral cancer awareness and screening.",
+details:"Oral cancer research focuses on early screening, awareness and timely medical assessment.",
+points:["Early screening","Public awareness","Risk factors","Clinical assessment"]
+},
+{
+id:"ortho",
+name:"Orthodontics",
+icon:"bi-bezier2",
+summary:"Research on braces and clear aligner treatments.",
+details:"Orthodontic research studies tooth alignment, treatment planning and long-term stability.",
+points:["Braces","Clear aligners","Digital planning","Retainers"]
+},
+{
+id:"decay",
+name:"Tooth Decay",
+icon:"bi-shield-check",
+summary:"Research on cavity prevention and dental care.",
+details:"Tooth decay research focuses on prevention, fluoride and preserving natural teeth.",
+points:["Fluoride","Cavity prevention","Healthy diet","Dental restorations"]
+}
+],
+
+publications:[
+{title:"Early Bone Healing Around Dental Implants",topic:"implants",year:2025,author:"Dr. Hamza Qureshi",journal:"Journal of Dental Research"},
+{title:"Dental Implant Stability and Long-Term Care",topic:"implants",year:2024,author:"Dr. Hamza Qureshi",journal:"Clinical Implant Review"},
+{title:"Prevention of Periodontal Disease",topic:"gum",year:2025,author:"Dr. Ayesha Rahman",journal:"Periodontal Practice Journal"},
+{title:"Gum Health and General Health",topic:"gum",year:2023,author:"Dr. Ayesha Rahman",journal:"Oral Health Journal"},
+{title:"Tooth Sensitivity After Whitening",topic:"whitening",year:2024,author:"Dr. Mariam Farooq",journal:"Aesthetic Dentistry"},
+{title:"Enamel Safety During Whitening",topic:"whitening",year:2022,author:"Dr. Mariam Farooq",journal:"Dental Materials"},
+{title:"Early Oral Cancer Screening",topic:"oral-cancer",year:2025,author:"Dr. Imran Siddiqui",journal:"Oral Oncology Review"},
+{title:"Oral Health Awareness in Communities",topic:"oral-cancer",year:2023,author:"Dr. Bilal Ahmed",journal:"Public Health Research"},
+{title:"Clear Aligners and Fixed Braces",topic:"ortho",year:2024,author:"Dr. Sana Malik",journal:"Orthodontic Research"},
+{title:"Long-Term Orthodontic Stability",topic:"ortho",year:2022,author:"Dr. Sana Malik",journal:"Dental Science Journal"},
+{title:"Fluoride and Cavity Prevention",topic:"decay",year:2025,author:"Dr. Bilal Ahmed",journal:"Preventive Dentistry"},
+{title:"Minimally Invasive Dental Treatment",topic:"decay",year:2023,author:"Dr. Mariam Farooq",journal:"Conservative Dentistry"}
+]
+
+};
+
+
+/* SELECTOR AND HTML SECURITY */
+
+const $ = selector => document.querySelector(selector);
+
+const escapeHTML = value => String(value).replace(/[&<>"']/g,char => ({
+"&":"&amp;",
+"<":"&lt;",
+">":"&gt;",
+'"':"&quot;",
+"'":"&#39;"
+}[char]));
+
+
+/* RENDER TOPICS */
+
+function renderTopics(){
+
+    $("#topicGrid").innerHTML = DB.topics.map(topic => `
+        <div class="card topic-card" data-topic="${topic.id}">
+
+            <div class="card-body">
+
+                <div class="topic-icon">
+                    <i class="bi ${topic.icon}"></i>
+                </div>
+
+                <h3>${escapeHTML(topic.name)}</h3>
+
+                <p>${escapeHTML(topic.summary)}</p>
+
+                <span class="read-more">Read More →</span>
+
+            </div>
+
+        </div>
+    `).join("");
+
+}
+
+renderTopics();
+
+
+/* TOPIC MODAL */
+
+function openTopic(id){
+
+    const topic = DB.topics.find(item => item.id === id);
+
+    if(!topic) return;
+
+    $("#tmTitle").textContent = topic.name;
+
+    $("#tmBody").innerHTML = `
+        <p>${escapeHTML(topic.details)}</p>
+
+        <h4>Research Areas</h4>
+
+        <ul>
+            ${topic.points.map(point => `<li>${escapeHTML(point)}</li>`).join("")}
+        </ul>
+    `;
+
+    $("#topicModal").classList.add("show");
+
+    document.body.style.overflow = "hidden";
+
+}
+
+function closeModal(){
+
+    $("#topicModal").classList.remove("show");
+
+    document.body.style.overflow = "";
+
+}
+
+$("#topicGrid").addEventListener("click",event => {
+
+    const card = event.target.closest(".topic-card");
+
+    if(card){
+        openTopic(card.dataset.topic);
+    }
+
+});
+
+$("#modalClose").addEventListener("click",closeModal);
+
+$("#topicModal").addEventListener("click",event => {
+
+    if(event.target.id === "topicModal"){
+        closeModal();
+    }
+
+});
+
+document.addEventListener("keydown",event => {
+
+    if(event.key === "Escape"){
+        closeModal();
+    }
+
+});
+
+
+/* PUBLICATIONS */
+
+function fillPublicationTopics(){
+
+    $("#pubTopic").innerHTML =
+    `<option value="all">All Topics</option>` +
+
+    DB.topics.map(topic =>
+        `<option value="${topic.id}">${escapeHTML(topic.name)}</option>`
+    ).join("");
+
+}
+
+function renderPublications(){
+
+    const search = $("#pubSearch").value.toLowerCase().trim();
+
+    const topic = $("#pubTopic").value;
+
+    const sort = $("#pubSort").value;
+
+    let publications = DB.publications.filter(pub => {
+
+        const searchable = (
+            pub.title + " " +
+            pub.author + " " +
+            pub.journal
+        ).toLowerCase();
+
+        return (topic === "all" || pub.topic === topic) &&
+               searchable.includes(search);
+
+    });
+
+    publications.sort((a,b) => {
+
+        return sort === "new" ? b.year-a.year : a.year-b.year;
+
+    });
+
+    $("#pubEmpty").hidden = publications.length > 0;
+
+    $("#pubGrid").innerHTML = publications.map(pub => {
+
+        const topicName = DB.topics.find(t => t.id === pub.topic).name;
+
+        return `
+            <div class="card">
+
+                <div class="card-body">
+
+                    <span class="pub-badge">${escapeHTML(topicName)}</span>
+
+                    <span class="pub-year">${pub.year}</span>
+
+                    <h5>${escapeHTML(pub.title)}</h5>
+
+                    <p>${escapeHTML(pub.author)}</p>
+
+                    <p>${escapeHTML(pub.journal)}</p>
+
+                </div>
+
+            </div>
+        `;
+
+    }).join("");
+
+}
+
+fillPublicationTopics();
+
+renderPublications();
+
+["pubSearch","pubTopic","pubSort"].forEach(id => {
+
+    $("#"+id).addEventListener("input",renderPublications);
+
+});
+
+
+/* INITIALIZE */
+
+$("#year").textContent = new Date().getFullYear();
+     fetch("footer.html")
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById("footer").innerHTML = data;
+        });
+</script>
+
+</body>
+</html>

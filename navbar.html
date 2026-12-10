@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <!-- <link rel="stylesheet" href="./styleee.css"> -->
+     <style>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 88px;
+
+    padding: 12px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #ffffff;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 4px 25px rgba(18, 52, 71, 0.08);
+}
+
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 27px;
+
+    background: linear-gradient(
+        135deg,
+        #087E9B,
+        #20C4B5
+    );
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 15px rgba(8, 126, 155, 0.22);
+
+    transition: 0.3s ease;
+}
+
+.logo:hover .logo-icon {
+    transform: rotate(-8deg) scale(1.06);
+}
+
+.logo-text {
+    font-size: 25px;
+    font-weight: 800;
+
+    color: #123447;
+    letter-spacing: -0.5px;
+}
+
+.logo-text small {
+    display: block;
+
+    font-size: 9px;
+    letter-spacing: 1.7px;
+
+    color: #159D9C;
+    margin-top: 4px;
+}
+
+
+/* ==============================
+   NAVIGATION LINKS
+============================== */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    position: relative;
+
+    color: #344D5B;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    padding: 10px 0;
+
+    transition: 0.3s ease;
+}
+
+
+/* HOVER EFFECT */
+
+.nav-links a:not(.contact-link):hover {
+    color: #079A9D;
+}
+
+
+/* ACTIVE LINK */
+
+.nav-links a.active:not(.contact-link) {
+    color: #079A9D;
+}
+
+.nav-links a.active:not(.contact-link)::after {
+    content: "";
+
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: #19B8B0;
+    border-radius: 5px;
+}
+
+
+
+
+.nav-links .contact-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 13px 19px;
+
+    color: white;
+    background: linear-gradient(
+        135deg,
+        #087E9B,
+        #19B8B0
+    );
+
+    border-radius: 9px;
+
+    box-shadow: 0 5px 15px rgba(8, 126, 155, 0.18);
+
+    transition: 0.3s ease;
+}
+
+.contact-link span {
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.nav-links .contact-link:hover {
+    background: #123F55;
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(18, 63, 85, 0.2);
+}
+
+.contact-link:hover span {
+    transform: translateX(4px);
+}
+
+
+
+
+.menu-toggle {
+    display: none;
+
+    width: 45px;
+    height: 43px;
+
+    background: #EAF7F8;
+    border: 1px solid #D5EEEE;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+    padding: 9px;
+}
+
+.menu-toggle span {
+    display: block;
+
+    width: 25px;
+    height: 2.5px;
+
+    margin: 5px auto;
+
+    background: #087E9B;
+    border-radius: 5px;
+
+    transition: 0.3s ease;
+}
+
+
+/* HAMBURGER TO CROSS */
+
+.menu-toggle.open span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+
+.menu-toggle.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.open span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        padding: 12px 3%;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .logo-text {
+        font-size: 21px;
+    }
+
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        min-height: 78px;
+        padding: 12px 5%;
+    }
+
+    .logo-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 24px;
+    }
+
+    .logo-text {
+        font-size: 21px;
+    }
+
+    /* SHOW HAMBURGER */
+
+    .menu-toggle {
+        display: block;
+    }
+
+    /* MOBILE DROPDOWN */
+
+    .nav-links {
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+
+        padding: 0 5%;
+
+        background: #ffffff;
+
+        box-shadow: 0 12px 20px rgba(18, 52, 71, 0.10);
+
+        max-height: 0;
+        overflow: hidden;
+        visibility: hidden;
+
+        transition:
+            max-height 0.4s ease,
+            padding 0.4s ease,
+            visibility 0.4s ease;
+    }
+
+  
+
+    .nav-links.show {
+        max-height: 550px;
+        padding: 15px 5% 25px;
+
+        visibility: visible;
+    }
+
+    .nav-links a {
+        padding: 14px 10px;
+
+        font-size: 14px;
+
+        border-bottom: 1px solid #EDF2F4;
+    }
+
+    .nav-links a.active:not(.contact-link)::after {
+        display: none;
+    }
+
+    /* CONTACT BUTTON */
+
+    .nav-links .contact-link {
+        justify-content: center;
+
+        margin-top: 13px;
+        border: none;
+    }
+
+}
+
+
+
+
+@media (max-width: 420px) {
+
+    .navbar {
+        min-height: 72px;
+        padding: 10px 4%;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo-icon {
+        width: 39px;
+        height: 39px;
+        font-size: 21px;
+        border-radius: 11px;
+    }
+
+    .logo-text {
+        font-size: 19px;
+    }
+
+    .logo-text small {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .menu-toggle {
+        width: 42px;
+        height: 41px;
+    }
+
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+
+    <!-- LOGO -->
+    <a href="index.html" class="logo">
+        <span class="logo-icon">✚</span>
+
+        <span class="logo-text">
+            Belleville
+            <small>DENTAL CARE & EDUCATION</small>
+        </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+    <nav class="nav-links" id="navLinks">
+
+        <a href="./index.html">Home</a>
+        <a href="./educational.html">Education</a>
+        <a href="./patient education.html">Patient Education</a>
+        <a href="./research.html">Research</a>
+        <a href="./products.html">Products</a>
+        <a href="./about.html">About Us</a>
+
+        <a href="./contact.html" class="contact-link">
+            Contact Us <span>→</span>
+        </a>
+
+    </nav>
+
+</header>
+<script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,1344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Education | Belleville Dental</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* ==============================
+           GLOBAL CSS
+        ============================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #087E9B;
+            --dark: #123447;
+            --teal: #19B8B0;
+            --light: #F1F9FB;
+            --text: #526575;
+            --white: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark);
+            background: var(--white);
+            line-height: 1.7;
+        }
+
+        button,
+        a {
+            font-family: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+        /* ==============================
+           NAVBAR
+        ============================== */
+
+        .navbar {
+            width: 100%;
+            min-height: 88px;
+            padding: 12px 5%;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            background: #ffffff;
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            box-shadow: 0 4px 25px rgba(18, 52, 71, 0.08);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: white;
+            font-size: 27px;
+
+            background: linear-gradient(135deg, #087E9B, #20C4B5);
+
+            border-radius: 14px;
+
+            box-shadow: 0 5px 15px rgba(8, 126, 155, 0.22);
+
+            transition: 0.3s ease;
+        }
+
+        .logo:hover .logo-icon {
+            transform: rotate(-8deg) scale(1.06);
+        }
+
+        .logo-text {
+            font-size: 25px;
+            font-weight: 800;
+            color: #123447;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text small {
+            display: block;
+            font-size: 9px;
+            letter-spacing: 1.7px;
+            color: #159D9C;
+            margin-top: 4px;
+        }
+
+
+        /* NAVIGATION LINKS */
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            position: relative;
+
+            color: #344D5B;
+            text-decoration: none;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            padding: 10px 0;
+
+            transition: 0.3s ease;
+        }
+
+        .nav-links a:not(.contact-link):hover {
+            color: #079A9D;
+        }
+
+        .nav-links a.active:not(.contact-link) {
+            color: #079A9D;
+        }
+
+        .nav-links a.active:not(.contact-link)::after {
+            content: "";
+            position: absolute;
+            bottom: 2px;
+            left: 0;
+
+            width: 100%;
+            height: 3px;
+
+            background: #19B8B0;
+            border-radius: 5px;
+        }
+
+
+        /* CONTACT BUTTON */
+
+        .nav-links .contact-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+
+            padding: 13px 19px;
+
+            color: white;
+
+            background: linear-gradient(135deg, #087E9B, #19B8B0);
+
+            border-radius: 9px;
+
+            box-shadow: 0 5px 15px rgba(8, 126, 155, 0.18);
+
+            transition: 0.3s ease;
+        }
+
+        .contact-link span {
+            font-size: 18px;
+            transition: 0.3s ease;
+        }
+
+        .nav-links .contact-link:hover {
+            background: #123F55;
+            transform: translateY(-3px);
+
+            box-shadow: 0 8px 18px rgba(18, 63, 85, 0.2);
+        }
+
+        .contact-link:hover span {
+            transform: translateX(4px);
+        }
+
+
+        /* HAMBURGER BUTTON */
+
+        .menu-toggle {
+            display: none;
+
+            width: 45px;
+            height: 43px;
+
+            background: #EAF7F8;
+            border: 1px solid #D5EEEE;
+
+            border-radius: 9px;
+
+            cursor: pointer;
+            padding: 9px;
+        }
+
+        .menu-toggle span {
+            display: block;
+
+            width: 25px;
+            height: 2.5px;
+
+            margin: 5px auto;
+
+            background: #087E9B;
+            border-radius: 5px;
+
+            transition: 0.3s ease;
+        }
+
+        .menu-toggle.open span:nth-child(1) {
+            transform: translateY(7.5px) rotate(45deg);
+        }
+
+        .menu-toggle.open span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .menu-toggle.open span:nth-child(3) {
+            transform: translateY(-7.5px) rotate(-45deg);
+        }
+
+
+        /* ==============================
+           HERO SECTION
+        ============================== */
+
+        .hero {
+            background: linear-gradient(135deg, #EAF7FA, #F5FCFC);
+            padding: 85px 0;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero h1 {
+            font-size: 43px;
+            font-weight: 800;
+            line-height: 1.3;
+            color: var(--dark);
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            color: var(--text);
+            font-size: 17px;
+            margin-bottom: 28px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 13px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 12px 23px;
+
+            border-radius: 8px;
+            text-decoration: none;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #087E9B, #19B8B0);
+            color: white;
+            border: 1px solid transparent;
+
+            box-shadow: 0 5px 15px rgba(8, 126, 155, 0.18);
+        }
+
+        .btn-primary:hover {
+            background: #123F55;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(18, 63, 85, 0.2);
+        }
+
+        .btn-outline {
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            color: white;
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+
+        /* ==============================
+           THEORY SECTION
+        ============================== */
+
+        .theory-section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 8px;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+
+            width: 65px;
+            height: 4px;
+
+            margin: 12px auto 0;
+
+            background: linear-gradient(90deg, var(--primary), var(--teal));
+            border-radius: 10px;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: var(--text);
+            font-size: 15px;
+            margin-bottom: 42px;
+        }
+
+
+        /* THEORY CARDS GRID */
+
+        .theory-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .theory-card {
+            background: white;
+
+            padding: 27px;
+
+            border: 1px solid #E6EEF1;
+            border-radius: 14px;
+
+            box-shadow: 0 5px 18px rgba(18, 52, 71, 0.06);
+
+            transition: 0.35s ease;
+        }
+
+        .theory-card:hover {
+            transform: translateY(-8px);
+
+            border-color: #B8E6E7;
+
+            box-shadow: 0 15px 30px rgba(8, 126, 155, 0.13);
+        }
+
+        .card-icon {
+            width: 55px;
+            height: 55px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 27px;
+
+            color: var(--primary);
+            background: #EAF7F8;
+
+            border-radius: 13px;
+
+            margin-bottom: 20px;
+
+            transition: 0.3s ease;
+        }
+
+        .theory-card:hover .card-icon {
+            background: linear-gradient(135deg, #087E9B, #19B8B0);
+            color: white;
+            transform: rotate(-5deg);
+        }
+
+        .theory-card h3 {
+            color: var(--dark);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .theory-card p {
+            color: var(--text);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+
+        /* ==============================
+           QUIZ SECTION
+        ============================== */
+
+        .quiz-section {
+            background: var(--light);
+            padding: 80px 0;
+        }
+
+        .quiz-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .quiz-box {
+            border: 1px solid #E0EAED;
+            border-radius: 12px;
+
+            padding: 23px;
+            margin-bottom: 20px;
+
+            background: white;
+
+            box-shadow: 0 4px 15px rgba(18, 52, 71, 0.04);
+
+            transition: 0.3s ease;
+        }
+
+        .quiz-box:hover {
+            box-shadow: 0 8px 20px rgba(18, 52, 71, 0.08);
+        }
+
+        .quiz-box.correct {
+            border: 1px solid #198754;
+            background: #F0FFF4;
+        }
+
+        .quiz-box.wrong {
+            border: 1px solid #DC3545;
+            background: #FFF5F5;
+        }
+
+        .question {
+            color: var(--dark);
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .question-number {
+            color: var(--primary);
+            margin-right: 5px;
+        }
+
+        .form-check {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 11px;
+        }
+
+        .form-check input {
+            width: 17px;
+            height: 17px;
+            accent-color: var(--primary);
+            cursor: pointer;
+        }
+
+        .form-check label {
+            color: var(--text);
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .explain {
+            margin-top: 15px;
+            font-size: 13px;
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .quiz-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .quiz-buttons button {
+            cursor: pointer;
+        }
+
+        .result {
+            display: none;
+
+            margin-top: 25px;
+            padding: 20px;
+
+            border-radius: 10px;
+
+            text-align: center;
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .result.show {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .result.success {
+            color: #146C43;
+            background: #D1E7DD;
+            border: 1px solid #A3CFBB;
+        }
+
+        .result.warning {
+            color: #856404;
+            background: #FFF3CD;
+            border: 1px solid #FFECB5;
+        }
+
+        .result.danger {
+            color: #842029;
+            background: #F8D7DA;
+            border: 1px solid #F1AEB5;
+        }
+
+
+        /* ==============================
+           FOOTER
+        ============================== */
+
+        footer {
+            background: var(--dark);
+            color: #D6E5EB;
+
+            text-align: center;
+
+            padding: 23px 15px;
+
+            font-size: 13px;
+        }
+
+
+        /* ==============================
+           ANIMATIONS
+        ============================== */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+        /* ==============================
+           RESPONSIVE DESIGN
+        ============================== */
+
+        @media (max-width: 1100px) {
+
+            .navbar {
+                padding: 12px 3%;
+            }
+
+            .nav-links {
+                gap: 14px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .logo-text {
+                font-size: 21px;
+            }
+
+        }
+
+
+        @media (max-width: 850px) {
+
+            .navbar {
+                min-height: 78px;
+                padding: 12px 5%;
+            }
+
+            .logo-icon {
+                width: 43px;
+                height: 43px;
+                font-size: 24px;
+            }
+
+            .logo-text {
+                font-size: 21px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+
+                width: 100%;
+
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+
+                gap: 0;
+                padding: 0 5%;
+
+                background: white;
+
+                box-shadow: 0 12px 20px rgba(18, 52, 71, 0.10);
+
+                max-height: 0;
+                overflow: hidden;
+                visibility: hidden;
+
+                transition:
+                    max-height 0.4s ease,
+                    padding 0.4s ease,
+                    visibility 0.4s ease;
+            }
+
+            .nav-links.show {
+                max-height: 550px;
+                padding: 15px 5% 25px;
+                visibility: visible;
+            }
+
+            .nav-links a {
+                padding: 14px 10px;
+                font-size: 14px;
+                border-bottom: 1px solid #EDF2F4;
+            }
+
+            .nav-links a.active:not(.contact-link)::after {
+                display: none;
+            }
+
+            .nav-links .contact-link {
+                justify-content: center;
+                margin-top: 13px;
+                border: none;
+            }
+
+            .theory-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .container {
+                width: 92%;
+            }
+
+            .hero {
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .hero-buttons {
+                align-items: stretch;
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .theory-section,
+            .quiz-section {
+                padding: 55px 0;
+            }
+
+            .section-title {
+                font-size: 26px;
+            }
+
+            .section-sub {
+                font-size: 13px;
+                margin-bottom: 30px;
+            }
+
+            .theory-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .theory-card {
+                padding: 23px;
+            }
+
+            .quiz-box {
+                padding: 18px;
+            }
+
+            .question {
+                font-size: 14px;
+            }
+
+            .quiz-buttons {
+                flex-direction: column;
+            }
+
+            .quiz-buttons .btn {
+                width: 100%;
+            }
+
+        }
+
+
+        @media (max-width: 420px) {
+
+            .navbar {
+                min-height: 72px;
+                padding: 10px 4%;
+            }
+
+            .logo {
+                gap: 8px;
+            }
+
+            .logo-icon {
+                width: 39px;
+                height: 39px;
+                font-size: 21px;
+                border-radius: 11px;
+            }
+
+            .logo-text {
+                font-size: 19px;
+            }
+
+            .logo-text small {
+                font-size: 7px;
+                letter-spacing: 1px;
+            }
+
+            .menu-toggle {
+                width: 42px;
+                height: 41px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ==============================
+         NAVBAR
+    ============================== -->
+
+    <div id="navbar"></div>
+
+
+    <!-- ==============================
+         HERO SECTION
+    ============================== -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <h1>
+                    Learn the basics,
+                    <span>protect your smile.</span>
+                </h1>
+
+                <p>
+                    Read the theory, then take a short quiz to check what you learned.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#theory" class="btn btn-primary">
+                        Start Reading →
+                    </a>
+
+                    <a href="#quiz" class="btn btn-outline">
+                        Go to Quiz
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         THEORY SECTION
+    ============================== -->
+
+    <section class="theory-section" id="theory">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Dental Health Theory
+            </h2>
+
+            <p class="section-sub">
+                Understand how your teeth work and how to look after them.
+            </p>
+
+
+            <div class="theory-grid">
+
+
+                <!-- CARD 1 -->
+
+                <div class="theory-card">
+
+                    <div class="card-icon">🦷</div>
+
+                    <h3>1. Parts of a Tooth</h3>
+
+                    <p>
+                        <b>Enamel</b> is the hard outer layer that protects the tooth.
+                        <b>Dentin</b> lies under it and is softer.
+                        <b>Pulp</b> is the center with nerves and blood vessels.
+                        Once enamel is damaged, the body cannot grow it back.
+                    </p>
+
+                </div>
+
+
+                <!-- CARD 2 -->
+
+                <div class="theory-card">
+
+                    <div class="card-icon">🦠</div>
+
+                    <h3>2. How Cavities Form</h3>
+
+                    <p>
+                        Plaque is a sticky layer of bacteria on teeth. When we eat sugar,
+                        bacteria turn it into acid. This acid slowly dissolves enamel
+                        and creates a hole called a cavity.
+                    </p>
+
+                </div>
+
+
+                <!-- CARD 3 -->
+
+                <div class="theory-card">
+
+                    <div class="card-icon">💧</div>
+
+                    <h3>3. Gum Disease</h3>
+
+                    <p>
+                        If plaque stays on teeth, it hardens into tartar and irritates gums.
+                        Early stage is <b>gingivitis</b> (red, bleeding gums).
+                        If ignored, it becomes <b>periodontitis</b> and can loosen teeth.
+                    </p>
+
+                </div>
+
+
+                <!-- CARD 4 -->
+
+                <div class="theory-card">
+
+                    <div class="card-icon">🪥</div>
+
+                    <h3>4. Correct Brushing</h3>
+
+                    <p>
+                        Brush <b>two times a day for two minutes</b> with fluoride toothpaste.
+                        Hold the brush at a slight angle to the gums and use gentle circles.
+                        Change your toothbrush every <b>3 months</b>.
+                    </p>
+
+                </div>
+
+
+                <!-- CARD 5 -->
+
+                <div class="theory-card">
+
+                    <div class="card-icon">🥤</div>
+
+                    <h3>5. Food and Habits</h3>
+
+                    <p>
+                        Limit sweets, soft drinks and sticky snacks. Drink more water.
+                        Floss once a day to clean between teeth, where the brush cannot reach.
+                        Avoid smoking and chewing tobacco.
+                    </p>
+
+                </div>
+
+
+                <!-- CARD 6 -->
+
+                <div class="theory-card">
+
+                    <div class="card-icon">📅</div>
+
+                    <h3>6. Regular Check-ups</h3>
+
+                    <p>
+                        Visit the dentist <b>every 6 months</b>, even without pain.
+                        Many problems start silently and are easy to treat if found early.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         QUIZ SECTION
+    ============================== -->
+
+    <section class="quiz-section" id="quiz">
+
+        <div class="container quiz-container">
+
+            <h2 class="section-title">
+                Quick Quiz
+            </h2>
+
+            <p class="section-sub">
+                Answer all questions, then click Submit.
+            </p>
+
+
+            <!-- QUESTIONS WILL APPEAR HERE -->
+
+            <div id="quizArea"></div>
+
+
+            <!-- QUIZ BUTTONS -->
+
+            <div class="quiz-buttons">
+
+                <button class="btn btn-primary" onclick="checkQuiz()">
+                    Submit Answers
+                </button>
+
+                <button class="btn btn-outline" onclick="resetQuiz()">
+                    Try Again
+                </button>
+
+            </div>
+
+
+            <!-- RESULT -->
+
+            <div id="result" class="result"></div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         FOOTER
+    ============================== -->
+
+    <div id="footer"></div>
+
+
+
+    <!-- ==============================
+         JAVASCRIPT
+    ============================== -->
+
+    <script>
+    fetch("navbar.html")
+
+    .then(response => response.text())
+
+            .then(data => {
+
+                document.getElementById("navbar").innerHTML = data;
+
+                let currentPage = window.location.pathname.split("/").pop();
+
+                let navLinks = document.querySelectorAll(".nav-links a");
+
+                navLinks.forEach(link => {
+
+                    if (link.getAttribute("href") === currentPage) {
+                        link.classList.add("active");
+                    }
+
+                });
+
+
+                // HAMBURGER MENU
+
+                let menuToggle = document.getElementById("menuToggle");
+
+                let navMenu = document.getElementById("navLinks");
+
+                if (menuToggle && navMenu) {
+
+                    menuToggle.addEventListener("click", function() {
+
+                        navMenu.classList.toggle("show");
+
+                        menuToggle.classList.toggle("open");
+
+                        let isOpen = navMenu.classList.contains("show");
+
+                        menuToggle.setAttribute("aria-expanded", isOpen);
+
+                    });
+
+
+                    // CLOSE MENU AFTER CLICKING LINK
+
+                    navLinks.forEach(link => {
+
+                        link.addEventListener("click", function() {
+
+                            navMenu.classList.remove("show");
+
+                            menuToggle.classList.remove("open");
+
+                            menuToggle.setAttribute("aria-expanded", "false");
+
+                        });
+
+                    });
+
+                }
+
+            })
+
+            .catch(error => {
+                console.log("Navbar loading error:", error);
+            });
+
+
+        // ==============================
+        // QUIZ DATA
+        // ==============================
+
+        // answer = index of correct option
+        // 0 = first option
+
+        var questions = [
+
+            {
+                q: "Which is the hard outer layer of a tooth?",
+                options: ["Pulp", "Enamel", "Dentin"],
+                answer: 1,
+                explain: "Enamel is the hardest outer layer and protects the tooth."
+            },
+
+            {
+                q: "What turns sugar into acid in the mouth?",
+                options: ["Bacteria in plaque", "Water", "Fluoride"],
+                answer: 0,
+                explain: "Bacteria in plaque make acid from sugar, and this acid damages enamel."
+            },
+
+            {
+                q: "How long should you brush each time?",
+                options: ["30 seconds", "1 minute", "2 minutes"],
+                answer: 2,
+                explain: "Brushing for two minutes, twice a day, cleans all surfaces properly."
+            },
+
+            {
+                q: "Bleeding and red gums are an early sign of what?",
+                options: ["Gingivitis", "Whitening", "Strong teeth"],
+                answer: 0,
+                explain: "Gingivitis is early gum disease and can be reversed with good cleaning."
+            },
+
+            {
+                q: "How often should you visit the dentist for a check-up?",
+                options: ["Only when in pain", "Every 6 months", "Once in 5 years"],
+                answer: 1,
+                explain: "Regular check-ups help find problems early."
+            }
+
+        ];
+
+
+
+        // ==============================
+        // SHOW QUESTIONS
+        // ==============================
+
+        function showQuiz() {
+
+            var html = "";
+
+            for (var i = 0; i < questions.length; i++) {
+
+                html += '<div class="quiz-box" id="box' + i + '">';
+
+                html += '<p class="question">';
+                html += '<span class="question-number">' + (i + 1) + '.</span> ';
+                html += questions[i].q;
+                html += '</p>';
+
+
+                for (var j = 0; j < questions[i].options.length; j++) {
+
+                    html += '<div class="form-check">';
+
+                    html += '<input type="radio" name="q' + i + '" id="q' + i + 'o' + j + '" value="' + j + '">';
+
+                    html += '<label for="q' + i + 'o' + j + '">';
+                    html += questions[i].options[j];
+                    html += '</label>';
+
+                    html += '</div>';
+
+                }
+
+
+                html += '<div class="explain" id="exp' + i + '"></div>';
+
+                html += '</div>';
+
+            }
+
+
+            document.getElementById("quizArea").innerHTML = html;
+
+        }
+
+
+
+        // ==============================
+        // CHECK ANSWERS
+        // ==============================
+
+        function checkQuiz() {
+
+            var score = 0;
+
+            for (var i = 0; i < questions.length; i++) {
+
+                var chosen = document.querySelector(
+                    'input[name="q' + i + '"]:checked'
+                );
+
+                var box = document.getElementById("box" + i);
+
+                var exp = document.getElementById("exp" + i);
+
+
+                box.classList.remove("correct", "wrong");
+
+
+                if (chosen && Number(chosen.value) === questions[i].answer) {
+
+                    score++;
+
+                    box.classList.add("correct");
+
+                    exp.innerHTML = "Correct! " + questions[i].explain;
+
+                }
+
+                else {
+
+                    box.classList.add("wrong");
+
+                    exp.innerHTML =
+                        "Correct answer: <b>" +
+                        questions[i].options[questions[i].answer] +
+                        "</b>. " +
+                        questions[i].explain;
+
+                }
+
+            }
+
+
+            // FINAL RESULT
+
+            var result = document.getElementById("result");
+
+            result.classList.remove("success", "warning", "danger");
+
+            result.classList.add("show");
+
+
+            var msg = "Your score: " + score + " / " + questions.length + ". ";
+
+
+            if (score >= 4) {
+
+                result.classList.add("success");
+
+                msg += "Great! You understand dental care well.";
+
+            }
+
+            else if (score >= 2) {
+
+                result.classList.add("warning");
+
+                msg += "Good try. Read the theory again to improve.";
+
+            }
+
+            else {
+
+                result.classList.add("danger");
+
+                msg += "Please read the theory section again and retry.";
+
+            }
+
+
+            result.innerHTML = msg;
+
+        }
+
+
+
+        // ==============================
+        // RESET QUIZ
+        // ==============================
+
+        function resetQuiz() {
+
+            showQuiz();
+
+            var result = document.getElementById("result");
+
+            result.classList.remove("show", "success", "warning", "danger");
+
+        }
+
+
+
+        // SHOW QUIZ WHEN PAGE LOADS
+
+        showQuiz();
+
+
+   
+        fetch("footer.html")
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById("footer").innerHTML = data;
+        });
+
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,1320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patient Education | Belleville Dental</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =========================
+           GLOBAL STYLING
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #087E9B;
+            --dark: #123447;
+            --teal: #19B8B0;
+            --light: #F1F9FB;
+            --text: #526575;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--white);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+        /* =========================
+           HERO SECTION
+        ========================= */
+
+        .hero {
+            padding: 75px 0;
+            background: linear-gradient(135deg, #EAF7FA, #F5FCFC);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--dark);
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero .lead {
+            font-size: 17px;
+            color: var(--text);
+            margin-bottom: 30px;
+        }
+
+
+        /* INTRODUCTION CARD */
+
+        .intro-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--teal);
+            box-shadow: 0 8px 25px rgba(18, 52, 71, 0.07);
+            transition: 0.3s ease;
+        }
+
+        .intro-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(18, 52, 71, 0.12);
+        }
+
+        .intro-card h3 {
+            color: var(--primary);
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .intro-card p {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .intro-card p:last-child {
+            margin-bottom: 0;
+        }
+
+
+        /* =========================
+           SECTION HEADINGS
+        ========================= */
+
+        .education-section {
+            padding: 75px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            color: var(--dark);
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: var(--text);
+            font-size: 15px;
+            margin-bottom: 40px;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--teal));
+            border-radius: 10px;
+            margin: 12px auto 0;
+        }
+
+
+        /* =========================
+           EDUCATION CARDS
+        ========================= */
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .education-card {
+            background: var(--white);
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #E6EEF1;
+            box-shadow: 0 5px 18px rgba(18, 52, 71, 0.06);
+            transition: 0.35s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .education-card:hover {
+            transform: translateY(-9px);
+            box-shadow: 0 15px 30px rgba(8, 126, 155, 0.14);
+            border-color: #B8E6E7;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            display: block;
+            background: #EAF7FA;
+            transition: 0.4s ease;
+        }
+
+        .education-card:hover .card-img {
+            transform: scale(1.04);
+        }
+
+        .image-wrapper {
+            overflow: hidden;
+        }
+
+        .card-body {
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .card-body h3 {
+            color: var(--dark);
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .card-body p {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 18px;
+            flex: 1;
+        }
+
+        .read-more {
+            background: transparent;
+            border: none;
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 700;
+            text-align: left;
+            padding: 0;
+            transition: 0.3s ease;
+            width: fit-content;
+        }
+
+        .read-more:hover {
+            color: var(--teal);
+            transform: translateX(5px);
+        }
+
+
+        /* =========================
+           FAQ SECTION
+        ========================= */
+
+        .faq-section {
+            padding: 65px 0 80px;
+            background: var(--light);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .accordion-item {
+            background: var(--white);
+            border: 1px solid #E0EAED;
+            border-radius: 10px;
+            margin-bottom: 14px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(18, 52, 71, 0.04);
+        }
+
+        .accordion-button {
+            width: 100%;
+            padding: 19px 22px;
+            background: var(--white);
+            border: none;
+            text-align: left;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            transition: 0.3s ease;
+        }
+
+        .accordion-button::after {
+            content: "+";
+            color: var(--primary);
+            font-size: 24px;
+            font-weight: 400;
+        }
+
+        .accordion-button.active {
+            color: var(--primary);
+            background: #F2FAFB;
+        }
+
+        .accordion-button.active::after {
+            content: "−";
+        }
+
+        .accordion-button:hover {
+            color: var(--primary);
+        }
+
+        .accordion-body {
+            display: none;
+            padding: 0 22px 20px;
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .accordion-body.show {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: var(--dark);
+            color: #D6E5EB;
+            text-align: center;
+            padding: 22px 15px;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           MODAL / POPUP
+        ========================= */
+
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(8, 29, 40, 0.72);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            z-index: 2000;
+            overflow-y: auto;
+        }
+
+        .modal.show {
+            display: flex;
+            animation: fadeIn 0.25s ease;
+        }
+
+        .modal-dialog {
+            width: 100%;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .modal-content {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+            animation: popupIn 0.3s ease;
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 20px 25px;
+            border-bottom: 1px solid #E5EFF1;
+        }
+
+        .modal-title {
+            color: var(--primary);
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .btn-close {
+            border: none;
+            background: #EAF7F8;
+            color: var(--dark);
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            font-size: 22px;
+            line-height: 1;
+            transition: 0.3s;
+        }
+
+        .btn-close:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: rotate(90deg);
+        }
+
+        .modal-body {
+            padding: 25px;
+            max-height: 65vh;
+            overflow-y: auto;
+        }
+
+        .modal-img {
+            width: 100%;
+            max-height: 260px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .modal-body p {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 13px;
+        }
+
+        .modal-body h6 {
+            color: var(--primary);
+            font-size: 16px;
+            font-weight: 700;
+            margin: 20px 0 8px;
+        }
+
+        .modal-body ul {
+            padding-left: 22px;
+            margin-bottom: 15px;
+        }
+
+        .modal-body li {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 7px;
+        }
+
+        .modal-footer {
+            padding: 15px 25px;
+            border-top: 1px solid #E5EFF1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .close-button {
+            padding: 10px 23px;
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .close-button:hover {
+            background: var(--dark);
+            transform: translateY(-2px);
+        }
+
+
+        /* =========================
+           ANIMATIONS
+        ========================= */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes popupIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 950px) {
+
+            .cards-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .container {
+                width: 92%;
+            }
+
+            .hero {
+                padding: 50px 0;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .hero .lead {
+                font-size: 14px;
+            }
+
+            .intro-card {
+                padding: 20px;
+            }
+
+            .education-section {
+                padding: 55px 0;
+            }
+
+            .section-title {
+                font-size: 25px;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+
+            .card-img {
+                height: 220px;
+            }
+
+            .faq-section {
+                padding: 50px 0;
+            }
+
+            .accordion-button {
+                padding: 16px;
+                font-size: 14px;
+            }
+
+            .modal {
+                padding: 10px;
+            }
+
+            .modal-header,
+            .modal-body {
+                padding: 18px;
+            }
+
+            .modal-title {
+                font-size: 18px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================= -->
+
+    <div id="navbar"></div>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================= -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h1>
+                Understand your teeth,
+                <span>care with confidence.</span>
+            </h1>
+
+            <p class="lead">
+                Simple guides to help you look after your smile.
+            </p>
+
+            <div class="intro-card">
+
+                <h3>Why Patient Education Matters</h3>
+
+                <p>
+                    Most dental problems like cavities and gum disease can be prevented
+                    when patients know how to take care of their teeth at home.
+                    Understanding what causes plaque, how sugar harms enamel and why
+                    regular cleaning is important helps you make better daily choices.
+                </p>
+
+                <p>
+                    Informed patients feel less afraid of treatment, notice warning
+                    signs early and follow the dentist's advice with confidence.
+                    Read the topics below to learn how to protect your teeth for life.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         PATIENT EDUCATION CARDS
+    ========================= -->
+
+    <section class="education-section">
+
+        <div class="container">
+
+            <h2 class="section-title">Patient Education</h2>
+
+            <p class="section-sub">
+                Click any topic to read more.
+            </p>
+
+
+            <div class="cards-grid">
+
+
+                <!-- CARD 1 -->
+
+                <div class="education-card">
+
+                    <div class="image-wrapper">
+                        <img src="./brush.png" class="card-img" alt="Brushing and flossing">
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>Brushing &amp; Flossing</h3>
+
+                        <p>
+                            The right technique and routine to keep teeth and gums healthy.
+                        </p>
+
+                        <button class="read-more" onclick="openTopic(0)">
+                            Read more →
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 2 -->
+
+                <div class="education-card">
+
+                    <div class="image-wrapper">
+                        <img src="./gum.png" class="card-img" alt="Gum disease">
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>Gum Disease</h3>
+
+                        <p>
+                            Spot early signs of gingivitis and learn how to prevent it.
+                        </p>
+
+                        <button class="read-more" onclick="openTopic(1)">
+                            Read more →
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 3 -->
+
+                <div class="education-card">
+
+                    <div class="image-wrapper">
+                        <img src="./teeth.png" class="card-img" alt="Teeth whitening">
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>Teeth Whitening</h3>
+
+                        <p>
+                            What to expect from whitening and how to protect your enamel.
+                        </p>
+
+                        <button class="read-more" onclick="openTopic(2)">
+                            Read more →
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 4 -->
+
+                <div class="education-card">
+
+                    <div class="image-wrapper">
+                        <img src="./root-canal.png" class="card-img" alt="Root canal care">
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>Root Canal Care</h3>
+
+                        <p>
+                            Before and after care so you recover comfortably.
+                        </p>
+
+                        <button class="read-more" onclick="openTopic(3)">
+                            Read more →
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 5 -->
+
+                <div class="education-card">
+
+                    <div class="image-wrapper">
+                        <img src="./kids.png" class="card-img" alt="Kids dental care">
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>Kids Dental Care</h3>
+
+                        <p>
+                            Healthy habits for children from their first tooth.
+                        </p>
+
+                        <button class="read-more" onclick="openTopic(4)">
+                            Read more →
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 6 -->
+
+                <div class="education-card">
+
+                    <div class="image-wrapper">
+                        <img src="./emergency.png" class="card-img" alt="Dental emergency">
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>Dental Emergencies</h3>
+
+                        <p>
+                            What to do when a tooth is knocked out, cracked or painful.
+                        </p>
+
+                        <button class="read-more" onclick="openTopic(5)">
+                            Read more →
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FAQ SECTION
+    ========================= -->
+
+    <section class="faq-section">
+
+        <div class="container faq-container">
+
+            <h2 class="section-title">
+                Frequently Asked Questions
+            </h2>
+
+            <p class="section-sub">
+                Quick answers to common questions.
+            </p>
+
+
+            <div class="accordion">
+
+
+                <!-- FAQ 1 -->
+
+                <div class="accordion-item">
+
+                    <button class="accordion-button">
+                        Is a root canal painful?
+                    </button>
+
+                    <div class="accordion-body">
+                        It is done under local anesthesia and feels similar to getting a filling.
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 2 -->
+
+                <div class="accordion-item">
+
+                    <button class="accordion-button">
+                        How often should I visit the dentist?
+                    </button>
+
+                    <div class="accordion-body">
+                        Every six months for a check-up and cleaning, or as advised.
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 3 -->
+
+                <div class="accordion-item">
+
+                    <button class="accordion-button">
+                        What should I do in a dental emergency?
+                    </button>
+
+                    <div class="accordion-body">
+                        Rinse with warm water, apply a cold pack and contact the clinic right away.
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+<div id="footer"></div>
+
+
+
+    <!-- =========================
+         POPUP / MODAL
+    ========================= -->
+
+    <div class="modal" id="topicModal" onclick="closeModalOutside(event)">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h3 class="modal-title" id="modalTitle"></h3>
+
+                    <button
+                        type="button"
+                        class="btn-close"
+                        onclick="closeTopic()"
+                        aria-label="Close"
+                    >
+                        &times;
+                    </button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <img id="modalImg" class="modal-img" src="" alt="">
+
+                    <div id="modalText"></div>
+
+                </div>
+
+
+                <div class="modal-footer">
+
+                    <button class="close-button" onclick="closeTopic()">
+                        Close
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+
+        // =========================
+        // FETCH NAVBAR
+        // =========================
+
+        fetch("navbar.html")
+
+            .then(response => response.text())
+
+            .then(data => {
+
+                document.getElementById("navbar").innerHTML = data;
+
+                let currentPage = window.location.pathname.split("/").pop();
+
+                let navLinks = document.querySelectorAll(".nav-links a");
+
+                navLinks.forEach(link => {
+
+                    if (link.getAttribute("href") === currentPage) {
+                        link.classList.add("active");
+                    }
+
+                });
+
+
+                // HAMBURGER MENU
+
+                let menuToggle = document.getElementById("menuToggle");
+
+                let navMenu = document.getElementById("navLinks");
+
+                if (menuToggle && navMenu) {
+
+                    menuToggle.addEventListener("click", function() {
+
+                        navMenu.classList.toggle("show");
+
+                        menuToggle.classList.toggle("open");
+
+                        let isOpen = navMenu.classList.contains("show");
+
+                        menuToggle.setAttribute("aria-expanded", isOpen);
+
+                    });
+
+
+                    // CLOSE MENU AFTER CLICKING LINK
+
+                    navLinks.forEach(link => {
+
+                        link.addEventListener("click", function() {
+
+                            navMenu.classList.remove("show");
+
+                            menuToggle.classList.remove("open");
+
+                            menuToggle.setAttribute("aria-expanded", "false");
+
+                        });
+
+                    });
+
+                }
+
+            })
+
+            .catch(error => {
+                console.log("Navbar loading error:", error);
+            });
+
+
+
+        // =========================
+        // TOPIC CONTENT
+        // =========================
+
+        var topics = [
+
+            {
+                title: "Brushing & Flossing",
+                img: "./images/brush.png",
+
+                text: `
+                    <p>Brushing and flossing remove plaque, the sticky layer of bacteria that causes cavities and gum disease.</p>
+
+                    <h6>How to brush</h6>
+
+                    <ul>
+                        <li>Brush two times a day, for two minutes each time.</li>
+                        <li>Use a soft toothbrush and fluoride toothpaste.</li>
+                        <li>Hold the brush at a slight angle to the gums and use gentle circles.</li>
+                        <li>Clean the outer, inner and chewing surfaces, and brush your tongue lightly.</li>
+                        <li>Change your toothbrush every 3 months, or sooner if the bristles are bent.</li>
+                    </ul>
+
+                    <h6>How to floss</h6>
+
+                    <ul>
+                        <li>Floss once a day, ideally before bedtime.</li>
+                        <li>Slide the floss gently between teeth and curve it around each tooth in a C shape.</li>
+                        <li>Move it up and down under the gum line. Do not snap it down hard.</li>
+                    </ul>
+
+                    <h6>Good to know</h6>
+
+                    <p>Do not brush too hard. Hard brushing can wear enamel and push gums back.</p>
+                `
+            },
+
+
+            {
+                title: "Gum Disease",
+                img: "./images/gum.png",
+
+                text: `
+                    <p>Gum disease starts when plaque stays on the teeth and irritates the gums. It is common, but it can be prevented and treated, especially when found early.</p>
+
+                    <h6>Stages</h6>
+
+                    <ul>
+                        <li><b>Gingivitis:</b> the early stage. Gums are red, swollen and may bleed when brushing. It can be reversed with good cleaning.</li>
+
+                        <li><b>Periodontitis:</b> if gingivitis is ignored, the infection spreads below the gum line and damages the bone that holds the teeth. Teeth can become loose.</li>
+                    </ul>
+
+                    <h6>Warning signs</h6>
+
+                    <ul>
+                        <li>Bleeding gums while brushing or flossing</li>
+                        <li>Bad breath that does not go away</li>
+                        <li>Gums that look red, swollen or are pulling back</li>
+                        <li>Loose teeth or a change in how teeth fit together</li>
+                    </ul>
+
+                    <h6>Prevention</h6>
+
+                    <p>Brush twice a day, floss daily, do not smoke and visit your dentist every 6 months for cleaning. Smoking and diabetes increase the risk of gum disease.</p>
+                `
+            },
+
+
+            {
+                title: "Teeth Whitening",
+                img: "./images/teeth.png",
+
+                text: `
+                    <p>Whitening lightens the colour of teeth that have become stained or yellow over time. It does not make teeth permanently white, and results differ from person to person.</p>
+
+                    <h6>Common causes of stains</h6>
+
+                    <ul>
+                        <li>Tea, coffee and cola</li>
+                        <li>Smoking and chewing tobacco</li>
+                        <li>Ageing and thinning of enamel</li>
+                    </ul>
+
+                    <h6>What to expect</h6>
+
+                    <ul>
+                        <li>Whitening works best on natural teeth. Crowns and fillings do not change colour.</li>
+                        <li>Some people feel temporary sensitivity or mild gum irritation.</li>
+                        <li>Results can last from months to a couple of years, depending on your habits.</li>
+                    </ul>
+
+                    <h6>Protect your enamel</h6>
+
+                    <ul>
+                        <li>Have a check-up first so cavities or gum problems are treated before whitening.</li>
+                        <li>Follow your dentist's instructions and do not overuse whitening products.</li>
+                        <li>Rinse with water after tea or coffee and keep brushing twice a day.</li>
+                    </ul>
+                `
+            },
+
+
+            {
+                title: "Root Canal Care",
+                img: "./images/root canal.png",
+
+                text: `
+                    <p>A root canal treatment removes infected or damaged pulp from inside a tooth so that the tooth can be saved instead of pulled out. It is done under local anesthesia and feels similar to getting a filling.</p>
+
+                    <h6>Before treatment</h6>
+
+                    <ul>
+                        <li>Tell your dentist about your medicines and any allergies.</li>
+                        <li>Eat a light meal before the visit.</li>
+                        <li>Take any antibiotics or medicines exactly as your dentist advises.</li>
+                    </ul>
+
+                    <h6>After treatment</h6>
+
+                    <ul>
+                        <li>Numbness goes away after a few hours. Avoid eating until it does, so you do not bite your cheek or tongue.</li>
+                        <li>Mild soreness for a few days is normal. Use pain medicine only as advised by your dentist.</li>
+                        <li>Avoid chewing hard food on that tooth until the final filling or crown is placed.</li>
+                        <li>Brush and floss as usual and keep your follow-up appointment.</li>
+                    </ul>
+
+                    <h6>Call your dentist if</h6>
+
+                    <p>You have severe pain, swelling, fever, or the bite feels uneven.</p>
+                `
+            },
+
+
+            {
+                title: "Kids Dental Care",
+                img: "./images/kids.png",
+
+                text: `
+                    <p>Healthy habits start early. Baby teeth hold space for adult teeth, so looking after them matters.</p>
+
+                    <h6>Simple guidelines</h6>
+
+                    <ul>
+                        <li>Clean your baby's gums with a soft cloth before teeth appear.</li>
+                        <li>Start brushing when the first tooth comes in. Use a very small smear of fluoride toothpaste for children under 3, and a pea-sized amount from age 3 to 6.</li>
+                        <li>Help children brush until they can do it well on their own.</li>
+                        <li>Take your child for the first dental visit by their first birthday, or when the first tooth appears.</li>
+                    </ul>
+
+                    <h6>Food and habits</h6>
+
+                    <ul>
+                        <li>Limit sweets, juices and sticky snacks.</li>
+                        <li>Do not put a baby to sleep with a milk or juice bottle.</li>
+                        <li>Make brushing fun by brushing together as a family.</li>
+                    </ul>
+                `
+            },
+
+
+            {
+                title: "Dental Emergencies",
+                img: "./images/emergency.png",
+
+                text: `
+                    <p>If you have a dental emergency, stay calm and contact the clinic right away. Acting quickly can save a tooth.</p>
+
+                    <h6>Knocked-out tooth</h6>
+
+                    <ul>
+                        <li>Pick the tooth up by the crown (the white part), not the root.</li>
+                        <li>If dirty, rinse it gently with milk or water. Do not scrub it.</li>
+                        <li>If possible, put it back in the socket and hold it there. Otherwise keep it in milk.</li>
+                        <li>See a dentist as soon as possible, ideally within an hour.</li>
+                    </ul>
+
+                    <h6>Cracked or broken tooth</h6>
+
+                    <ul>
+                        <li>Rinse your mouth with warm water.</li>
+                        <li>Apply a cold pack on the cheek to reduce swelling.</li>
+                        <li>Keep any broken pieces and bring them to the dentist.</li>
+                    </ul>
+
+                    <h6>Severe toothache</h6>
+
+                    <ul>
+                        <li>Rinse with warm water and gently floss to remove any food stuck between teeth.</li>
+                        <li>Use a cold pack outside the cheek. Do not place medicine directly on the gum.</li>
+                    </ul>
+
+                    <h6>Go to emergency care immediately if</h6>
+
+                    <p>You have heavy bleeding, swelling of the face or neck, difficulty breathing or swallowing, or injury to the jaw.</p>
+                `
+            }
+
+        ];
+
+
+
+        // =========================
+        // OPEN TOPIC POPUP
+        // =========================
+
+        function openTopic(index) {
+
+            var topic = topics[index];
+
+            document.getElementById("modalTitle").textContent = topic.title;
+
+            document.getElementById("modalImg").src = topic.img;
+
+            document.getElementById("modalImg").alt = topic.title;
+
+            document.getElementById("modalText").innerHTML = topic.text;
+
+            document.getElementById("topicModal").classList.add("show");
+
+            document.body.style.overflow = "hidden";
+
+        }
+
+
+
+        // =========================
+        // CLOSE TOPIC POPUP
+        // =========================
+
+        function closeTopic() {
+
+            document.getElementById("topicModal").classList.remove("show");
+
+            document.body.style.overflow = "";
+
+        }
+
+
+
+        // CLOSE POPUP WHEN CLICKING OUTSIDE
+
+        function closeModalOutside(event) {
+
+            if (event.target.id === "topicModal") {
+                closeTopic();
+            }
+
+        }
+
+
+
+        // CLOSE POPUP WITH ESCAPE KEY
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+                closeTopic();
+            }
+
+        });
+
+
+
+        // =========================
+        // FAQ ACCORDION
+        // =========================
+
+        var faqButtons = document.querySelectorAll(".accordion-button");
+
+        faqButtons.forEach(button => {
+
+            button.addEventListener("click", function() {
+
+                var currentAnswer = this.nextElementSibling;
+
+                var alreadyOpen = currentAnswer.classList.contains("show");
+
+
+                // CLOSE ALL FAQ ANSWERS
+
+                document.querySelectorAll(".accordion-body").forEach(answer => {
+                    answer.classList.remove("show");
+                });
+
+                document.querySelectorAll(".accordion-button").forEach(btn => {
+                    btn.classList.remove("active");
+                });
+
+
+                // OPEN CLICKED ANSWER
+
+                if (!alreadyOpen) {
+
+                    currentAnswer.classList.add("show");
+
+                    this.classList.add("active");
+
+                }
+
+            });
+
+        });
+
+
+        
+        // fetch("navbar.html")
+        // .then(response => response.text())
+        // .then(data => {
+        //     document.getElementById("navbar").innerHTML = data;
+        // });
+
+        fetch("footer.html")
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById("footer").innerHTML = data;
+        });
+
+
+    </script>
+
+</body>
+
+</html>

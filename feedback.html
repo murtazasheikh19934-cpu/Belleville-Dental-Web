@@ -1,0 +1,685 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback | Belleville Dental</title>
+
+<style>
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #EAF8FA;
+    color: #123447;
+}
+
+/* FEEDBACK SECTION */
+.feedback-section {
+    width: 100%;
+    padding: 75px 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    background: linear-gradient(135deg, #EAF8FA, #F7FCFD);
+}
+
+/* FEEDBACK CARD */
+.feedback-container {
+    width: 100%;
+    max-width: 760px;
+    padding: 45px;
+    background: #ffffff;
+    border: 1px solid #E0F0F2;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(18,52,71,0.08);
+    transition: 0.3s ease;
+}
+
+.feedback-container:hover,
+.reviews-container:hover {
+    box-shadow: 0 15px 40px rgba(8,126,155,0.13);
+    transform: translateY(-3px);
+}
+
+/* HEADING */
+.feedback-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.feedback-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+    font-size: 30px;
+    color: white;
+    background: linear-gradient(135deg,#087E9B,#20C4B5);
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(8,126,155,0.22);
+    transition: 0.3s ease;
+}
+
+.feedback-icon:hover {
+    transform: rotate(-8deg) scale(1.06);
+}
+
+.feedback-heading h1 {
+    color: #123447;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.feedback-heading h1 span {
+    color: #159D9C;
+}
+
+.feedback-heading p {
+    color: #71878C;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FORM */
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label,
+.rating-box label {
+    display: block;
+    color: #344D5B;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #D5E7EA;
+    border-radius: 9px;
+    outline: none;
+    background: #FAFDFD;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    color: #123447;
+    transition: 0.3s ease;
+}
+
+.form-group input:hover,
+.form-group textarea:hover {
+    border-color: #19B8B0;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #087E9B;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(25,184,176,0.10);
+}
+
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* STAR RATING */
+.rating-box {
+    margin-bottom: 25px;
+}
+
+.stars {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stars span {
+    font-size: 38px;
+    color: #D8E3E5;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.stars span:hover {
+    transform: scale(1.2);
+}
+
+.stars span.active {
+    color: #FFB800;
+    text-shadow: 0 3px 10px rgba(255,184,0,0.20);
+}
+
+.rating-text {
+    margin-top: 8px;
+    color: #159D9C;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+    width: 100%;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: none;
+    border-radius: 9px;
+    color: #ffffff;
+    background: linear-gradient(135deg,#087E9B,#19B8B0);
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(8,126,155,0.18);
+    transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: #123F55;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(18,63,85,0.20);
+}
+
+/* SUCCESS MESSAGE */
+.success-message {
+    display: none;
+    padding: 15px;
+    margin-top: 18px;
+    text-align: center;
+    background: #EAF8FA;
+    border: 1px solid #CDEBED;
+    border-radius: 12px;
+    color: #087E9B;
+    font-size: 13px;
+}
+
+/* CUSTOMER REVIEWS */
+.reviews-container {
+    width: 100%;
+    max-width: 760px;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #E0F0F2;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(18,52,71,0.08);
+    transition: 0.3s ease;
+}
+
+.reviews-heading {
+    margin-bottom: 25px;
+}
+
+.reviews-heading h2 {
+    color: #123447;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.reviews-heading h2 span {
+    color: #159D9C;
+}
+
+.reviews-heading p {
+    margin-top: 7px;
+    color: #71878C;
+    font-size: 13px;
+}
+
+.review-count {
+    color: #087E9B;
+    font-weight: 600;
+}
+
+/* INDIVIDUAL REVIEW */
+.review-card {
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #E0F0F2;
+    border-radius: 11px;
+    background: #FAFDFD;
+    transition: 0.3s ease;
+}
+
+.review-card:hover {
+    border-color: #19B8B0;
+    transform: translateX(4px);
+    box-shadow: 0 5px 15px rgba(8,126,155,0.08);
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.review-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #123447;
+}
+
+.review-stars {
+    color: #FFB800;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.review-date {
+    color: #91A5AA;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.review-comment {
+    color: #526D75;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 13px;
+    overflow-wrap: anywhere;
+}
+
+.no-reviews {
+    padding: 25px;
+    text-align: center;
+    color: #71878C;
+    font-size: 13px;
+    background: #FAFDFD;
+    border: 1px dashed #CDEBED;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .feedback-section {
+        padding: 40px 5%;
+    }
+
+    .feedback-container,
+    .reviews-container {
+        padding: 28px 20px;
+    }
+
+    .feedback-heading h1 {
+        font-size: 24px;
+    }
+
+    .feedback-heading p {
+        font-size: 12px;
+    }
+
+    .stars {
+        gap: 7px;
+    }
+
+    .stars span {
+        font-size: 32px;
+    }
+
+    .reviews-heading h2 {
+        font-size: 21px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar"></div>
+
+<!-- FEEDBACK SECTION -->
+<section class="feedback-section">
+
+    <!-- FEEDBACK FORM CARD -->
+    <div class="feedback-container">
+
+        <div class="feedback-heading">
+
+            <div class="feedback-icon">✉</div>
+
+            <h1>Share Your <span>Feedback</span></h1>
+
+            <p>
+                Your experience matters to us.
+                Let us know how we are doing and
+                help us make Belleville Dental better.
+            </p>
+
+        </div>
+
+        <form id="feedbackForm">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email address" required>
+            </div>
+
+            <div class="rating-box">
+
+                <label>Rate Your Experience</label>
+
+                <div class="stars" id="stars">
+                    <span data-rating="1">★</span>
+                    <span data-rating="2">★</span>
+                    <span data-rating="3">★</span>
+                    <span data-rating="4">★</span>
+                    <span data-rating="5">★</span>
+                </div>
+
+                <p class="rating-text" id="ratingText">
+                    Select your rating
+                </p>
+
+            </div>
+
+            <div class="form-group">
+                <label for="comment">Your Comments</label>
+                <textarea id="comment"
+                    placeholder="Write your experience or suggestions here..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Submit Feedback →
+            </button>
+
+        </form>
+
+        <div class="success-message" id="successMessage">
+            Thank you! Your feedback has been added successfully.
+        </div>
+
+    </div>
+
+
+    <!-- CUSTOMER REVIEWS SECTION -->
+    <div class="reviews-container">
+
+        <div class="reviews-heading">
+            <h2>Customer <span>Reviews</span></h2>
+
+            <p>
+                See what other visitors say about Belleville Dental.
+            </p>
+
+            <p class="review-count" id="reviewCount">
+                0 Reviews
+            </p>
+        </div>
+
+        <div id="reviewsList">
+
+            <div class="no-reviews">
+                No reviews yet. Be the first to share your experience!
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+
+
+<script>
+
+    
+
+// ==============================
+// STAR RATING SYSTEM
+// ==============================
+
+const stars = document.querySelectorAll("#stars span");
+const ratingText = document.getElementById("ratingText");
+
+let selectedRating = 0;
+
+const ratingLabels = [
+    "Poor",
+    "Fair",
+    "Good",
+    "Very Good",
+    "Excellent"
+];
+
+function showStars(rating) {
+
+    stars.forEach(star => {
+
+        const value = Number(star.dataset.rating);
+
+        star.classList.toggle("active", value <= rating);
+
+    });
+
+}
+
+stars.forEach(star => {
+
+    star.addEventListener("mouseover", function() {
+        showStars(Number(this.dataset.rating));
+    });
+
+    star.addEventListener("click", function() {
+
+        selectedRating = Number(this.dataset.rating);
+
+        showStars(selectedRating);
+
+        ratingText.textContent =
+            ratingLabels[selectedRating - 1];
+
+    });
+
+});
+
+document.getElementById("stars").addEventListener("mouseleave", function() {
+    showStars(selectedRating);
+});
+
+
+// ==============================
+// GET SAVED REVIEWS
+// ==============================
+
+function getReviews() {
+
+    try {
+        return JSON.parse(
+            localStorage.getItem("bellevilleFeedback") || "[]"
+        );
+    } catch (error) {
+        return [];
+    }
+
+}
+
+
+// ==============================
+// DISPLAY CUSTOMER REVIEWS
+// ==============================
+
+function displayReviews() {
+
+    const reviews = getReviews();
+
+    const reviewsList = document.getElementById("reviewsList");
+
+    const reviewCount = document.getElementById("reviewCount");
+
+    reviewsList.innerHTML = "";
+
+    reviewCount.textContent =
+        reviews.length + (reviews.length === 1 ? " Review" : " Reviews");
+
+
+    if (reviews.length === 0) {
+
+        reviewsList.innerHTML = `
+            <div class="no-reviews">
+                No reviews yet. Be the first to share your experience!
+            </div>
+        `;
+
+        return;
+
+    }
+
+
+    // SHOW NEWEST REVIEW FIRST
+
+    reviews.slice().reverse().forEach(review => {
+
+        const card = document.createElement("div");
+
+        card.className = "review-card";
+
+
+        const top = document.createElement("div");
+        top.className = "review-top";
+
+        const name = document.createElement("div");
+        name.className = "review-name";
+        name.textContent = review.name;
+
+        const rating = document.createElement("div");
+        rating.className = "review-stars";
+
+        rating.textContent =
+            "★".repeat(review.rating) +
+            "☆".repeat(5 - review.rating);
+
+        top.appendChild(name);
+        top.appendChild(rating);
+
+
+        const date = document.createElement("div");
+        date.className = "review-date";
+        date.textContent = review.date;
+
+
+        const comment = document.createElement("p");
+        comment.className = "review-comment";
+        comment.textContent = review.comment;
+
+
+        card.appendChild(top);
+        card.appendChild(date);
+        card.appendChild(comment);
+
+        reviewsList.appendChild(card);
+
+    });
+
+}
+
+
+// ==============================
+// SUBMIT FEEDBACK
+// ==============================
+
+const feedbackForm = document.getElementById("feedbackForm");
+
+feedbackForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (selectedRating === 0) {
+        alert("Please select your star rating!");
+        return;
+    }
+
+
+    const feedback = {
+
+        name: document.getElementById("name").value.trim(),
+
+        email: document.getElementById("email").value.trim(),
+
+        rating: selectedRating,
+
+        comment: document.getElementById("comment").value.trim(),
+
+        date: new Date().toLocaleDateString()
+
+    };
+
+
+    // SAVE REVIEW
+
+    const allFeedback = getReviews();
+
+    allFeedback.push(feedback);
+
+    localStorage.setItem(
+        "bellevilleFeedback",
+        JSON.stringify(allFeedback)
+    );
+
+
+    // SHOW SUCCESS MESSAGE
+
+    document.getElementById("successMessage").style.display = "block";
+
+
+    // CLEAR FORM
+
+    feedbackForm.reset();
+
+    selectedRating = 0;
+
+    showStars(0);
+
+    ratingText.textContent = "Select your rating";
+
+
+    // UPDATE REVIEWS SECTION
+
+    displayReviews();
+
+});
+
+
+// SHOW SAVED REVIEWS WHEN PAGE LOADS
+
+displayReviews();
+
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Belleville Dental</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --navy:#123447;
+    --teal:#087E9B;
+    --mint:#20C4B5;
+    --light:#EAF7F8;
+    --text:#344D5B;
+    --muted:#647985;
+    --border:#D9E9EA;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Figtree',sans-serif;
+    color:var(--navy);
+    background:white;
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+h1,h2,h3,h4{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    line-height:1.2;
+}
+
+p{
+    color:var(--muted);
+}
+
+section{
+    padding:85px 0;
+}
+
+.bg-light{
+    background:var(--light);
+}
+
+.text-center{
+    text-align:center;
+}
+
+.mb-2{margin-bottom:8px;}
+.mb-5{margin-bottom:48px;}
+.me-2{margin-right:8px;}
+
+.section-title{
+    font-size:clamp(28px,4vw,40px);
+    color:var(--navy);
+    margin-bottom:15px;
+}
+
+.section-sub{
+    text-align:center;
+    margin:0 auto 45px;
+    max-width:600px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto;
+}
+
+.row{
+    display:flex;
+    flex-wrap:wrap;
+    margin-left:-12px;
+    margin-right:-12px;
+}
+
+.row>[class*="col-"]{
+    padding-left:12px;
+    padding-right:12px;
+    min-width:0;
+}
+
+.g-5{row-gap:48px;}
+.g-4{row-gap:24px;}
+.g-3{row-gap:16px;}
+
+.align-items-center{align-items:center;}
+.justify-content-center{justify-content:center;}
+
+.col-6{width:50%;}
+
+.col-md-3,
+.col-md-4,
+.col-md-6,
+.col-lg-3,
+.col-lg-5,
+.col-lg-6{
+    width:100%;
+}
+
+/* NAVBAR */
+
+#navbar{
+    width:100%;
+    position:relative;
+    z-index:1000;
+}
+
+/* HERO */
+
+.hero{
+    padding:85px 0 105px;
+    background:
+        radial-gradient(circle at 90% 10%,#D8F4F1 0,transparent 45%),
+        linear-gradient(120deg,#ffffff,#F4FBFC);
+}
+
+.brand{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:'Fraunces',serif;
+    font-size:21px;
+    font-weight:600;
+    color:var(--teal);
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:clamp(35px,5vw,58px);
+    color:var(--navy);
+    margin-bottom:22px;
+}
+
+.hero p.lead-text{
+    font-size:17px;
+    margin-bottom:30px;
+    max-width:550px;
+}
+
+.hero-img-wrap{
+    position:relative;
+}
+
+.hero-img{
+    width:100%;
+    height:480px;
+    object-fit:cover;
+    object-position:center top;
+    border-radius:200px 200px 24px 24px;
+    box-shadow:0 24px 60px rgba(18,52,71,.17);
+    transition:.4s ease;
+}
+
+.hero-img:hover{
+    transform:translateY(-5px);
+}
+
+.hero-badge{
+    position:absolute;
+    left:-18px;
+    bottom:36px;
+    background:white;
+    border-radius:16px;
+    padding:15px 22px;
+    box-shadow:0 12px 30px rgba(18,52,71,.15);
+}
+
+.hero-badge strong{
+    display:block;
+    font-size:25px;
+    color:var(--teal);
+    line-height:1.2;
+}
+
+.hero-badge span{
+    font-size:13px;
+    color:var(--muted);
+}
+
+/* BUTTONS */
+
+.btn-blue{
+    display:inline-block;
+    background:linear-gradient(135deg,var(--teal),var(--mint));
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:13px 27px;
+    font-family:'Figtree',sans-serif;
+    font-weight:700;
+    text-decoration:none;
+    box-shadow:0 6px 16px rgba(8,126,155,.18);
+    transition:.3s ease;
+}
+
+.btn-blue:hover{
+    background:var(--navy);
+    color:white;
+    transform:translateY(-3px);
+    box-shadow:0 10px 22px rgba(18,52,71,.2);
+}
+
+.btn-line{
+    display:inline-block;
+    background:white;
+    color:var(--teal);
+    border:2px solid var(--teal);
+    border-radius:10px;
+    padding:11px 25px;
+    font-weight:700;
+    text-decoration:none;
+    transition:.3s ease;
+}
+
+.btn-line:hover{
+    background:var(--teal);
+    color:white;
+    transform:translateY(-3px);
+}
+
+/* STATS */
+
+.stats{
+    padding:0;
+    margin-top:-48px;
+    position:relative;
+    z-index:2;
+}
+
+.stats-bar{
+    background:linear-gradient(135deg,#123447,#087E9B);
+    color:white;
+    border-radius:20px;
+    padding:35px 20px;
+    box-shadow:0 15px 35px rgba(18,52,71,.16);
+}
+
+.stats-bar h2{
+    color:white;
+    font-size:35px;
+    margin-bottom:5px;
+}
+
+.stats-bar p{
+    color:#D1E8EA;
+    margin:0 auto;
+    font-size:14px;
+}
+
+.stats-bar .col-6+.col-6{
+    border-left:1px solid rgba(255,255,255,.15);
+}
+
+/* OUR STORY */
+
+.about-img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:24px 24px 24px 120px;
+    box-shadow:0 15px 35px rgba(18,52,71,.12);
+    transition:.4s ease;
+}
+
+.about-img:hover{
+    transform:scale(1.02);
+}
+
+/* MISSION VISION VALUES */
+
+.value{
+    padding:15px 28px;
+    text-align:center;
+}
+
+.value+.value{
+    border-left:1px solid var(--border);
+}
+
+.value .icon{
+    width:68px;
+    height:68px;
+    margin:0 auto 18px;
+    display:grid;
+    place-items:center;
+    font-size:29px;
+    background:white;
+    border-radius:50%;
+    border:1px solid var(--border);
+    box-shadow:0 5px 15px rgba(8,126,155,.08);
+    transition:.3s ease;
+}
+
+.value:hover .icon{
+    background:var(--teal);
+    transform:translateY(-5px) rotate(5deg);
+}
+
+.value h3{
+    font-size:22px;
+    color:var(--navy);
+    margin-bottom:10px;
+}
+
+.value p{
+    margin:0 auto;
+}
+
+/* CARDS */
+
+.card{
+    border:1px solid var(--border);
+    border-radius:17px;
+    overflow:hidden;
+    height:100%;
+    background:white;
+    transition:.35s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(8,126,155,.15);
+    border-color:var(--mint);
+}
+
+.card-body{
+    padding:23px;
+}
+
+.card-title{
+    font-family:'Fraunces',serif;
+    font-size:21px;
+    color:var(--navy);
+    margin-bottom:8px;
+}
+
+.card-text{
+    color:var(--muted);
+    margin:0;
+    font-size:15px;
+}
+
+.service-img{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+    background:var(--light);
+    transition:.4s ease;
+}
+
+.card:hover .service-img{
+    transform:scale(1.04);
+}
+
+.team-img{
+    width:100%;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    object-position:center 20%;
+    background:var(--light);
+    transition:.4s ease;
+}
+
+.role{
+    display:inline-block;
+    background:var(--light);
+    color:var(--teal);
+    font-weight:700;
+    font-size:13px;
+    padding:5px 13px;
+    border-radius:20px;
+    margin-bottom:12px;
+}
+
+/* WHY CHOOSE US */
+
+.why-item{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:18px 4px;
+    border-bottom:1px solid var(--border);
+    font-weight:600;
+    color:var(--text);
+    transition:.3s ease;
+}
+
+.why-item:hover{
+    color:var(--teal);
+    padding-left:12px;
+}
+
+.why-item .tick{
+    flex:none;
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--teal),var(--mint));
+    color:white;
+    display:grid;
+    place-items:center;
+    font-size:15px;
+}
+
+/* GALLERY */
+
+.gallery img{
+    width:100%;
+    height:100%;
+    min-height:240px;
+    object-fit:cover;
+    border-radius:18px;
+    transition:transform .4s ease;
+}
+
+.gallery .tile{
+    overflow:hidden;
+    border-radius:18px;
+    height:100%;
+}
+
+.gallery .tile:hover img{
+    transform:scale(1.06);
+}
+
+.gallery .tall{
+    min-height:500px;
+}
+
+/* CTA */
+
+.cta{
+    background:linear-gradient(135deg,#087E9B,#20C4B5);
+    color:white;
+    text-align:center;
+    padding:75px 20px;
+}
+
+.cta h2{
+    color:white;
+    font-size:clamp(28px,4vw,40px);
+}
+
+.cta p{
+    color:#E5FFFF;
+    margin:15px auto 28px;
+}
+
+.cta .btn-white{
+    display:inline-block;
+    background:white;
+    color:var(--teal);
+    font-weight:800;
+    border-radius:10px;
+    padding:13px 30px;
+    text-decoration:none;
+    transition:.3s ease;
+}
+
+.cta .btn-white:hover{
+    background:var(--navy);
+    color:white;
+    transform:translateY(-3px);
+}
+
+/* FOOTER CONTAINER */
+
+#footer{
+    width:100%;
+}
+
+/* BACK TO TOP */
+
+#topBtn{
+    position:fixed;
+    bottom:22px;
+    right:22px;
+    display:none;
+    border:none;
+    background:linear-gradient(135deg,var(--teal),var(--mint));
+    color:white;
+    width:46px;
+    height:46px;
+    border-radius:50%;
+    font-size:22px;
+    box-shadow:0 8px 20px rgba(18,52,71,.2);
+    cursor:pointer;
+    z-index:999;
+    transition:.3s ease;
+}
+
+#topBtn:hover{
+    background:var(--navy);
+    transform:translateY(-5px);
+}
+
+/* TABLET */
+
+@media(min-width:768px){
+    .col-md-3{width:25%;}
+    .col-md-4{width:33.3333%;}
+    .col-md-6{width:50%;}
+}
+
+@media(min-width:992px){
+    .col-lg-3{width:25%;}
+    .col-lg-5{width:41.6667%;}
+    .col-lg-6{width:50%;}
+
+    .me-lg-4{margin-right:24px;}
+    .ms-lg-4{margin-left:24px;}
+}
+
+/* MOBILE */
+
+@media(max-width:991px){
+
+    section{
+        padding:65px 0;
+    }
+
+    .hero{
+        padding:55px 0 85px;
+    }
+
+    .hero-img{
+        height:380px;
+    }
+
+    .hero-badge{
+        left:12px;
+    }
+}
+
+@media(max-width:850px){
+
+    .row{
+        margin-left:-8px;
+        margin-right:-8px;
+    }
+
+    .row>[class*="col-"]{
+        padding-left:8px;
+        padding-right:8px;
+    }
+}
+
+@media(max-width:767px){
+
+    .container{
+        width:92%;
+    }
+
+    .value+.value{
+        border-left:0;
+        border-top:1px solid var(--border);
+        padding-top:30px;
+        margin-top:20px;
+    }
+
+    .stats-bar .col-6:nth-child(3){
+        border-left:0;
+    }
+
+    .gallery .tall{
+        min-height:280px;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .about-img{
+        height:320px;
+    }
+
+    .row>[class*="col-"]{
+        width:100%;
+    }
+
+    .stats-bar .col-6{
+        width:50%;
+    }
+}
+
+@media(max-width:420px){
+
+    section{
+        padding:55px 0;
+    }
+
+    .hero{
+        padding-top:40px;
+    }
+
+    .hero h1{
+        font-size:33px;
+    }
+
+    .hero-img{
+        height:300px;
+    }
+
+    .hero-badge{
+        padding:11px 15px;
+    }
+
+    .stats-bar{
+        padding:25px 12px;
+    }
+
+    .stats-bar h2{
+        font-size:28px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+
+    html{
+        scroll-behavior:auto;
+    }
+
+    *{
+        transition:none!important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar"></div>
+
+<!-- HERO SECTION -->
+<header class="hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <div class="brand">🦷 Belleville Dental</div>
+
+                <h1>Gentle dental care for your whole family</h1>
+
+                <p class="lead-text">
+                    For over 15 years, Belleville Dental has helped families smile with confidence.
+                    Modern equipment, caring dentists and a clinic where you feel at ease.
+                </p>
+
+                <a href="#team" class="btn-blue me-2 mb-2">Meet our dentists</a>
+                <a href="#services" class="btn-line mb-2">See our services</a>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="hero-img-wrap">
+
+                    <img class="hero-img"
+                         src="./dental.png"
+                         onerror="this.onerror=null;this.src='./images/clinic3.png';"
+                         alt="Belleville Dental clinic">
+
+                    <div class="hero-badge">
+                        <strong>4.9★</strong>
+                        <span>Rated by 12,000+ patients</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<!-- STATS -->
+<section class="stats">
+    <div class="container">
+
+        <div class="stats-bar">
+
+            <div class="row g-4 text-center">
+
+                <div class="col-6 col-md-3">
+                    <h2><span class="counter" data-target="15">0</span>+</h2>
+                    <p>Years of experience</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2><span class="counter" data-target="12000">0</span>+</h2>
+                    <p>Happy patients</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2><span class="counter" data-target="8">0</span></h2>
+                    <p>Expert dentists</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2>4.9★</h2>
+                    <p>Average rating</p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- OUR STORY -->
+<section>
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-md-6">
+                <img src="./story.png" alt="Our story" class="about-img">
+            </div>
+
+            <div class="col-md-6">
+
+                <h2 class="section-title">Our story</h2>
+
+                <p>
+                    Belleville Dental opened with one chair and one simple goal:
+                    make dental visits something people no longer fear.
+                    Today we are a full-service clinic trusted by thousands of families.
+                </p>
+
+                <p>
+                    We explain every step, show you your options and never rush.
+                    Your comfort and long-term oral health always come first.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- MISSION / VISION / VALUES -->
+<section class="bg-light">
+    <div class="container">
+
+        <h2 class="section-title text-center mb-5">What we stand for</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 value">
+                <div class="icon">🎯</div>
+                <h3>Our mission</h3>
+                <p>To deliver painless, affordable and honest dental care to every patient.</p>
+            </div>
+
+            <div class="col-md-4 value">
+                <div class="icon">👁️</div>
+                <h3>Our vision</h3>
+                <p>A community where healthy smiles are normal and dental fear is a thing of the past.</p>
+            </div>
+
+            <div class="col-md-4 value">
+                <div class="icon">💙</div>
+                <h3>Our values</h3>
+                <p>Compassion, honesty, hygiene and continuous learning guide everything we do.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <div class="container">
+
+        <h2 class="section-title text-center">Our services</h2>
+        <p class="section-sub">Everything your family needs, under one roof.</p>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="service-img" src="./checkup.png" alt="General checkup">
+                    <div class="card-body">
+                        <h3 class="card-title">General checkups</h3>
+                        <p class="card-text">Exams, cleaning and X-rays to catch problems early.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="service-img" src="./whitening.png" alt="Teeth whitening">
+                    <div class="card-body">
+                        <h3 class="card-title">Teeth whitening</h3>
+                        <p class="card-text">Safe, professional whitening for a brighter smile.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="service-img" src="./braces.png" alt="Braces and aligners">
+                    <div class="card-body">
+                        <h3 class="card-title">Braces &amp; aligners</h3>
+                        <p class="card-text">Straighter teeth for kids, teens and adults.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="service-img" src="./implants.png" alt="Dental implants">
+                    <div class="card-body">
+                        <h3 class="card-title">Implants &amp; crowns</h3>
+                        <p class="card-text">Natural-looking replacements that last for years.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="bg-light">
+    <div class="container">
+
+        <h2 class="section-title text-center">Meet our dentists</h2>
+        <p class="section-sub">Experienced, friendly and always happy to explain.</p>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="team-img" src="./ayesha.png" alt="Dr. Ayesha Khan">
+                    <div class="card-body">
+                        <h3 class="card-title">Dr. Ayesha Khan</h3>
+                        <span class="role">Lead dentist</span>
+                        <p class="card-text">15 years in family and cosmetic dentistry.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="team-img" src="./omar.png" alt="Dr. Omar Siddiqui">
+                    <div class="card-body">
+                        <h3 class="card-title">Dr. Omar Siddiqui</h3>
+                        <span class="role">Orthodontist</span>
+                        <p class="card-text">Specialist in braces and clear aligners.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="team-img" src="./sana.png" alt="Dr. Sana Malik">
+                    <div class="card-body">
+                        <h3 class="card-title">Dr. Sana Malik</h3>
+                        <span class="role">Implant surgeon</span>
+                        <p class="card-text">Focused on implants and restorative care.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="team-img" src="./bilal.png" alt="Dr. Bilal Ahmed" style="object-position:center 35%;">
+                    <div class="card-body">
+                        <h3 class="card-title">Dr. Bilal Ahmed</h3>
+                        <span class="role">Pediatric dentist</span>
+                        <p class="card-text">Makes every child's first visit fun.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section>
+    <div class="container">
+
+        <h2 class="section-title text-center mb-5">Why choose Belleville Dental</h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-5 me-lg-4">
+                <div class="why-item"><span class="tick">✓</span>Modern digital X-rays</div>
+                <div class="why-item"><span class="tick">✓</span>Strict hygiene standards</div>
+                <div class="why-item"><span class="tick">✓</span>Clear and fair pricing</div>
+            </div>
+
+            <div class="col-lg-5 ms-lg-4">
+                <div class="why-item"><span class="tick">✓</span>Evening and weekend hours</div>
+                <div class="why-item"><span class="tick">✓</span>Child-friendly rooms</div>
+                <div class="why-item"><span class="tick">✓</span>Same-day emergency care</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="bg-light">
+    <div class="container">
+
+        <h2 class="section-title text-center mb-5">Inside our clinic</h2>
+
+        <div class="row g-3 gallery">
+
+            <div class="col-md-6">
+                <div class="tile tall">
+                    <img class="tall" src="./clinic3.png" alt="Reception">
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="row g-3">
+
+                    <div class="col-12">
+                        <div class="tile">
+                            <img src="./clicic1.png" alt="Treatment room">
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="tile">
+                            <img src="./clinic2.png" alt="Clinic interior">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+    <div class="container">
+        <h2>Ready for a healthier smile?</h2>
+        <p>Our friendly team is here to help you take care of your smile.</p>
+        <a href="contact.html" class="btn-white">Contact Us →</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+
+<!-- BACK TO TOP -->
+<button id="topBtn" title="Go to top" aria-label="Go to top">↑</button>
+
+<script>
+
+/* NAVBAR FETCH */
+
+fetch("./navbar.html")
+.then(response => {
+    if (!response.ok) {
+        throw new Error("navbar.html could not be loaded: " + response.status);
+    }
+
+    return response.text();
+})
+.then(data => {
+
+    document.getElementById("navbar").innerHTML = data;
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    const currentPage =
+        window.location.pathname.split("/").pop() || "index.html";
+
+    if (navLinks) {
+
+        navLinks.querySelectorAll("a").forEach(link => {
+
+            const linkPage = link.getAttribute("href");
+
+            if (linkPage === currentPage) {
+                link.classList.add("active");
+            }
+
+        });
+    }
+
+    if (menuToggle && navLinks) {
+
+        menuToggle.addEventListener("click", function() {
+
+            menuToggle.classList.toggle("open");
+            navLinks.classList.toggle("show");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                navLinks.classList.contains("show")
+            );
+
+        });
+
+        navLinks.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", function() {
+
+                menuToggle.classList.remove("open");
+                navLinks.classList.remove("show");
+
+                menuToggle.setAttribute("aria-expanded","false");
+
+            });
+
+        });
+    }
+
+})
+.catch(error => {
+    console.error("Navbar loading error:", error);
+});
+
+
+/* STATS COUNTER */
+
+const counters = document.querySelectorAll(".counter");
+
+function runCounter(counter) {
+
+    const target = Number(counter.getAttribute("data-target"));
+
+    let current = 0;
+
+    const step = Math.max(1,Math.ceil(target/100));
+
+    const timer = setInterval(function() {
+
+        current += step;
+
+        if (current >= target) {
+            current = target;
+            clearInterval(timer);
+        }
+
+        counter.textContent = current.toLocaleString();
+
+    },20);
+}
+
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver(function(entries,obs) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+
+                runCounter(entry.target);
+
+                obs.unobserve(entry.target);
+
+            }
+
+        });
+
+    },{threshold:0.5});
+
+    counters.forEach(counter => observer.observe(counter));
+
+}
+else {
+
+    counters.forEach(runCounter);
+
+}
+
+
+/* BACK TO TOP BUTTON */
+
+const topBtn = document.getElementById("topBtn");
+
+if (topBtn) {
+
+    window.addEventListener("scroll",function() {
+
+        topBtn.style.display =
+            window.scrollY > 300 ? "block" : "none";
+
+    });
+
+    topBtn.addEventListener("click",function() {
+
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        });
+
+    });
+
+}
+
+
+/* FOOTER FETCH - UPDATED */
+
+async function loadFooter() {
+
+    const footerContainer = document.getElementById("footer");
+
+    if (!footerContainer) {
+        console.error("Footer container not found!");
+        return;
+    }
+
+    try {
+
+        const footerURL = new URL("./footer.html", window.location.href);
+
+        const response = await fetch(footerURL);
+
+        if (!response.ok) {
+            throw new Error(
+                "footer.html not found. Status: " + response.status
+            );
+        }
+
+        const footerCode = await response.text();
+
+        // Parse footer file whether it is a full HTML page or a fragment
+        const parser = new DOMParser();
+
+        const footerDocument = parser.parseFromString(
+            footerCode,
+            "text/html"
+        );
+
+        // Load footer CSS and stylesheet links
+        footerDocument.querySelectorAll("style, link[rel='stylesheet']").forEach(element => {
+
+            const clone = element.cloneNode(true);
+
+            if (element.tagName.toLowerCase() === "link") {
+                clone.href = new URL(element.getAttribute("href"), footerURL).href;
+            }
+
+            document.head.appendChild(clone);
+
+        });
+
+        // Get actual footer content
+        let footerContent = footerDocument.body.innerHTML;
+
+        // If file contains only an HTML fragment, use its parsed body
+        if (!footerContent.trim()) {
+            footerContent = footerCode;
+        }
+
+        footerContainer.innerHTML = footerContent;
+
+        // Run scripts included inside footer.html
+        const footerScripts = footerContainer.querySelectorAll("script");
+
+        footerScripts.forEach(oldScript => {
+
+            const newScript = document.createElement("script");
+
+            Array.from(oldScript.attributes).forEach(attribute => {
+                newScript.setAttribute(attribute.name, attribute.value);
+            });
+
+            newScript.textContent = oldScript.textContent;
+
+            oldScript.replaceWith(newScript);
+
+        });
+
+        // Update footer year
+        const year = footerContainer.querySelector("#year");
+
+        if (year) {
+            year.textContent = new Date().getFullYear();
+        }
+
+        console.log("Footer loaded successfully!");
+
+    }
+
+    catch(error) {
+
+        console.error("Footer loading error:", error);
+
+        footerContainer.innerHTML =
+            "<p style='text-align:center;padding:30px;color:red;'>Footer could not be loaded. Check footer.html location and filename.</p>";
+
+    }
+
+}
+
+loadFooter();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+
+<style>
+/* ==============================
+   FOOTER DESIGN
+============================== */
+
+.main-footer {
+    background: #063B4A;
+    color: #ffffff;
+    padding: 55px 7% 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-brand {
+    max-width: 350px;
+}
+
+.footer-brand h2 {
+    font-size: 27px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.footer-brand h2 span {
+    color: #19B8B0;
+}
+
+.footer-brand p {
+    color: #D0E4E8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-links h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.footer-links a {
+    display: block;
+    text-decoration: none;
+    color: #D0E4E8;
+    margin-bottom: 13px;
+    font-size: 14px;
+    width: fit-content;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #19B8B0;
+    transform: translateX(6px);
+}
+
+/* FEEDBACK BUTTON */
+
+.feedback-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #19B8B0;
+    color: #ffffff !important;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.feedback-btn:hover {
+    background: #ffffff;
+    color: #087E9B !important;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.18);
+    margin-top: 45px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-bottom p {
+    color: #BBD3D9;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .main-footer {
+        padding: 40px 7% 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+</style>
+
+
+<footer class="main-footer">
+
+    <div class="footer-container">
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+            <h2>Belleville <span>Dental</span></h2>
+
+            <p>
+                Your smile deserves the best care.
+                Explore dental education, research and
+                resources with Belleville Dental.
+            </p>
+        </div>
+
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <a href="./index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="./sitemap.html">Site Map</a>
+        </div>
+
+
+        <!-- FEEDBACK -->
+
+        <div class="footer-links">
+            <h3>Your Feedback</h3>
+
+            <p style="color:#D0E4E8; font-size:14px; margin-bottom:18px;">
+                Help us improve your experience.
+            </p>
+
+            <a href="./feedback.html" class="feedback-btn">
+                Give Feedback →
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        <p>© 2026 Belleville Dental. All Rights Reserved.</p>
+
+        <p>Designed with care for your smile.</p>
+
+    </div>
+
+</footer>

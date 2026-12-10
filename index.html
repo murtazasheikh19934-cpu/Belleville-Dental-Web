@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belleville Dental | Your Smile, Our Priority</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+   <div id="navbar"></div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="small-title">WELCOME TO BELLEVILLE DENTAL</span>
+            <h1>Your Smile,<br><span>Our Priority.</span></h1>
+
+            <p>
+                Discover professional dental care, trusted guidance
+                and helpful resources for a healthier smile.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#why-choose" class="btn-primary">Explore More</a>
+                <a href="contact.html" class="btn-outline">Contact Us</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="./head-image.png" alt="Professional Dentist">
+        </div>
+    </section>
+
+   
+
+    <!-- ABOUT -->
+    <section class="about-section">
+        <div class="about-image">
+            <img src="./about-page-image.png" alt="Dental Clinic">
+        </div>
+
+        <div class="about-content">
+            <span class="small-title">ABOUT OUR WEBSITE</span>
+            <h2>About Belleville Dental</h2>
+
+            <p>
+                Welcome to Belleville Dental. Our mission is to provide
+                helpful dental information, professional learning
+                resources and guidance for better oral health.
+            </p>
+
+            <a href="./about.html" class="btn-primary">Read More</a>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services-section">
+        <div class="section-heading">
+            <span class="small-title">WHAT WE OFFER</span>
+            <h2>Our Services</h2>
+            <p>Explore our dental care resources for a healthy smile.</p>
+        </div>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <img src="./checkup.png" alt="Dental Checkup">
+                <div class="card-content">
+                    <h3>Dental Checkup</h3>
+                    <p>Learn about regular dental examinations and oral health.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <img src="./cleaning.png" alt="Teeth Cleaning">
+                <div class="card-content">
+                    <h3>Teeth Cleaning</h3>
+                    <p>Discover the importance of professional teeth cleaning.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <img src="./braces.png" alt="Dental Braces">
+                <div class="card-content">
+                    <h3>Dental Braces</h3>
+                    <p>Explore information about braces and teeth alignment.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <img src="./root-canal.png" alt="Root Canal">
+                <div class="card-content">
+                    <h3>Root Canal</h3>
+                    <p>Understand root canal treatment and dental care.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose-section" id="why-choose">
+        <div class="section-heading">
+            <span class="small-title">WHY BELLEVILLE DENTAL</span>
+            <h2>Why Choose Us?</h2>
+            <p>
+                Discover trusted dental education, useful resources
+                and the latest dental knowledge.
+            </p>
+        </div>
+
+        <div class="why-container">
+
+            <div class="why-card">
+                <img src="./guidence-image.png" alt="Professional Guidance">
+                <h3>Professional Guidance</h3>
+                <p>
+                    Explore dental courses, student resources
+                    and professional learning materials.
+                </p>
+                <a href="./educational.html">Explore More →</a>
+            </div>
+
+            <div class="why-card">
+                <img src="./patient-education.png" alt="Patient Education">
+                <h3>Patient Education</h3>
+                <p>
+                    Learn about oral hygiene, dental problems
+                    and proper teeth care.
+                </p>
+                <a href="./patient education.html">Learn More →</a>
+            </div>
+
+            <div class="why-card">
+                <img src="./research-image.png" alt="Latest Dental Research">
+                <h3>Latest Research</h3>
+                <p>
+                    Discover dental research, new studies
+                    and educational articles.
+                </p>
+                <a href="./research.html">Read More →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+ <div id="footer"></div>
+
+    <script src="scripts.js">
+           fetch("footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+    </script>
+</body>
+</html>
